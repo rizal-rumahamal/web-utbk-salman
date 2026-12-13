@@ -28,6 +28,7 @@ function inline(s) {
   return parts.map((p, i) => {
     if (i % 2) return math(p);
     return esc(p.replace(/\\\$/g, '$')).replace(/\\\*/g, '&#42;')
+      .replace(/&lt;(\/?)(b|i|u|sub|sup|br)&gt;/g, '<$1$2>')
       .replace(/\[img:([^\]]+)\]/g, (m, src) => `<img src="${src}" alt="Gambar soal" loading="lazy">`)
       .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
       .replace(/__(.+?)__/g, '<u>$1</u>')

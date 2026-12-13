@@ -14,7 +14,7 @@ for (const id of ids) {
       if (!q.q || !q.e) { console.log(w, 'q/e kosong'); err++; }
       if (q.k === 'bs') { if (!Array.isArray(q.st) || q.st.length !== q.a.length) { console.log(w, 'bs tidak cocok'); err++; } }
       else if (q.k === 'is') { if (q.a === undefined) { console.log(w, 'isian tanpa kunci'); err++; } }
-      else { if (!Array.isArray(q.o) || q.o.length !== 5 || !(q.a >= 0 && q.a < 5)) { console.log(w, 'pg tidak valid'); err++; } }
+      else { if (!Array.isArray(q.o) || q.o.length < 4 || q.o.length > 5 || !(q.a >= 0 && q.a < q.o.length)) { console.log(w, 'pg tidak valid'); err++; } }
       Object.keys(q).forEach(k => { if (!'t d q o a e w img k st lab'.split(' ').includes(k)) { console.log(w, 'kunci asing', k); err++; } });
     }));
   });
