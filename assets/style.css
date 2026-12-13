@@ -585,3 +585,45 @@ table.t,table.ntab{font-size:13.5px}
 .top .lc{white-space:nowrap}
 @media(max-width:480px){.top .who{display:none}}
 .tl-row.tl-head{font-size:11px;padding-top:7px;padding-bottom:7px}
+
+/* ---------- Tema v2.1: sidebar biru terang + header putih (seperti referensi) ---------- */
+:root{--acc:#0a6fd6;--blue:#0a7cf0;--bg:#f3f7fc;--foam:#e8f2fe;--line:#dde6f0}
+.btn.pri{background:var(--blue);border-color:var(--blue)}
+.btn.pri:hover{background:#0867cc;border-color:#0867cc}
+.sbar{background:var(--blue);color:#fff;border-right:0}
+.sbar>.brand{border-bottom:1px solid rgb(255 255 255/.22)}
+.sbar>.brand .lc{color:#fff}
+.sbar>.brand .lc small{color:#cfe5ff}
+.me{background:rgb(255 255 255/.12);border-color:rgb(255 255 255/.18)}
+.me .av{background:#fff;color:var(--blue)}
+.me b{color:#fff}.me small{color:#d6e9ff}
+.snav .grp{color:rgb(255 255 255/.7)}
+.snav a{color:#fff;font-weight:600}
+.snav a .ico{color:#fff}
+.snav a:hover{background:rgb(255 255 255/.12);color:#fff}
+.snav a.on{background:rgb(255 255 255/.2);color:#fff;font-weight:800}
+.snav a.on .ico{color:#fff}
+.snav a.on::before{background:var(--flag)}
+.snav .sub a{border-color:rgb(255 255 255/.4);color:#fff}
+.snav .sub a:hover{background:rgb(255 255 255/.12);border-color:#fff;color:#fff}
+.snav .sub a.on{background:#fff;color:var(--blue);border-color:#fff}
+.sout{color:#e3f0ff;border-top-color:rgb(255 255 255/.22)}
+.sout:hover{color:#fff;background:rgb(255 255 255/.1)}
+/* header putih */
+.top{background:#fff;box-shadow:0 1px 3px rgb(16 40 64/.06)}
+.top .ttl{display:none;font-family:"Nunito",sans-serif;font-weight:700;font-size:17px;color:var(--ink)}
+@media(min-width:1024px){
+  body:not(.noside):not(.focus) .top{display:block}
+  body:not(.noside):not(.focus) .top .menubtn,body:not(.noside):not(.focus) .top .brand{display:none}
+  body:not(.noside):not(.focus) .top .ttl{display:block}
+  .top .in{min-height:56px;padding:6px 28px}
+}
+.top .who{font-weight:600;color:var(--mute)}
+/* aksen biru lebih terasa */
+.phead h1,.hero h1,.tl-hero h1,.sec>h2{color:#0b3a6b}
+.tile .badge,.prose h3::before,.prose ol>li::before{background:var(--blue)}
+.tabs button.on{color:var(--blue);border-bottom-color:var(--blue)}
+.hero{border-top:4px solid var(--blue)}
+.tl-hero{border-top:4px solid var(--blue)}
+.prose table.t th,.tl-head{background:#e8f2fe!important;color:#0b3a6b}
+.topic .n{background:var(--foam);color:var(--blue)}
