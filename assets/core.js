@@ -48,6 +48,20 @@ function fmt(s) {
   flush();
   return out.join('\n').replace(/\n?(<div class="tw">[\s\S]*?<\/div>)\n?/g, '$1');
 }
+/* teks bacaan: setiap baris menjadi paragraf rata kiri-kanan; tabel tetap tabel */
+function para(s) {
+  const L = String(s ?? '').split('\n'), out = []; let tb = [];
+  const flush = () => { if (tb.length) { out.push(fmt(tb.join('\n'))); tb = []; } };
+  for (const l of L) {
+    if (/^\s*\|.*\|\s*$/.test(l)) { tb.push(l); continue; }
+    flush();
+    const t = l.trim(); if (!t) continue;
+    const li = /^(•|-|\(\d+\)|\d+[.)]|[a-e][.)])\s/.test(t);
+    out.push(`<p${li ? ' class="li"' : ''}>${inline(t)}</p>`);
+  }
+  flush();
+  return out.join('');
+}
 /* materi ditulis sebagai HTML; rumus di dalamnya tetap memakai $...$ */
 function mathHTML(html) { return String(html).replace(/(?<!\\)\$([^$]+?)(?<!\\)\$/g, (m, t) => math(t.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>'))).replace(/\\\$/g, '$'); }
 
@@ -162,5 +176,5 @@ async function boot() {
   route();
 }
 
-return { $, esc, fmt, inline, mathHTML, shuffle, fmtTime, fmtDate, num, toast, ask, load, local, API, S, ROUTES, page, route, paintMe, boot, cfg, ONLINE };
+return { $, esc, fmt, para, inline, mathHTML, shuffle, fmtTime, fmtDate, num, toast, ask, load, local, API, S, ROUTES, page, route, paintMe, boot, cfg, ONLINE };
 })();

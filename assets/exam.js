@@ -1,6 +1,6 @@
 /* Try Out UTBK: daftar paket, pilih 3 prodi, ujian per subtes ala CAT, penilaian, hasil + kelulusan prodi + pembahasan */
 window.EXAM = (() => {
-const { $, esc, fmt, page, load, local, ROUTES, fmtTime, fmtDate, ask, toast, API, num } = APP;
+const { $, esc, fmt, para, page, load, local, ROUTES, fmtTime, fmtDate, ask, toast, API, num } = APP;
 const KEY = 'lcsExam';
 let X = null, tick = null;
 
@@ -77,7 +77,7 @@ async function resume() {
     $('eSteps').innerHTML = SUBTES.map((x, i) => `<span class="${i === X.si ? 'on' : i < X.si ? 'done' : ''}">${x.id}</span>`).join('');
     const pas = q.w ? P.W[q.w] : null;
     $('eGrid').classList.toggle('wide', !!pas); $('ePas').classList.toggle('hide', !pas);
-    if (pas) $('ePas').innerHTML = `<div class="passage">${pas.judul ? `<b class="pt">${esc(pas.judul)}</b>` : ''}${fmt(pas.teks)}</div>`;
+    if (pas) $('ePas').innerHTML = `<div class="passage">${pas.judul ? `<b class="pt">${esc(pas.judul)}</b>` : ''}${para(pas.teks)}</div>`;
     $('eQ').innerHTML = QUIZ.html(q, A()[X.qi], { no: X.qi + 1 });
     QUIZ.bind($('eQ'), q, () => A()[X.qi], (v) => { A()[X.qi] = v; save(); if (QUIZ.kind(q) !== 'is') draw(); else map(); });
     $('ePrev').disabled = X.qi === 0;
@@ -156,7 +156,7 @@ async function hasil(id) {
       const ok = QUIZ.correct(q, A[i]), an = QUIZ.answered(q, A[i]);
       if (fk === 'ok' && !ok || fk === 'no' && (ok || !an) || fk === 'kosong' && an) return '';
       const pas = q.w && q.w !== lastW ? P.W[q.w] : null; lastW = q.w || lastW;
-      return `${pas ? `<details class="card" style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:700;color:var(--acc)">Teks bacaan: ${esc(pas.judul || 'lihat teks')}</summary><div class="passage" style="margin-top:10px">${fmt(pas.teks)}</div></details>` : ''}<article class="card">${QUIZ.html(q, A[i], { rev: true, no: i + 1 })}</article>`;
+      return `${pas ? `<details class="card" style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:700;color:var(--acc)">Teks bacaan: ${esc(pas.judul || 'lihat teks')}</summary><div class="passage" style="margin-top:10px">${para(pas.teks)}</div></details>` : ''}<article class="card">${QUIZ.html(q, A[i], { rev: true, no: i + 1 })}</article>`;
     }).join('') || '<p class="mute">Tidak ada soal untuk filter ini.</p>';
     app.querySelectorAll('#fS button').forEach(b => b.onclick = () => { fs = b.dataset.s; draw(); });
     app.querySelectorAll('#fK button').forEach(b => b.onclick = () => { fk = b.dataset.k; draw(); });
