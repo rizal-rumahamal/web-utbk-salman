@@ -6,13 +6,24 @@ topik: [
 
 { id: 'bilangan', judul: 'Bilangan, eksponen, akar, dan logaritma', ring: 'Sifat eksponen, bentuk akar, rasionalisasi, dan sifat logaritma.',
 html: `<h3>Sifat eksponen</h3>
-<ul><li>$a^m\\cdot a^n=a^{m+n}$, $\\;a^m:a^n=a^{m-n}$, $\\;(a^m)^n=a^{mn}$</li><li>$a^0=1$, $\\;a^{-n}=\\dfrac1{a^n}$, $\\;a^{\\frac mn}=\\sqrt[n]{a^m}$</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Sifat</th><th>Rumus</th></tr>
+<tr><td><b>Perkalian & pembagian</b></td><td>$a^m\\cdot a^n=a^{m+n}$, $\\;a^m:a^n=a^{m-n}$</td></tr>
+<tr><td><b>Pangkat dari pangkat</b></td><td>$(a^m)^n=a^{mn}$</td></tr>
+<tr><td><b>Pangkat nol & negatif</b></td><td>$a^0=1$, $\\;a^{-n}=\\dfrac1{a^n}$</td></tr>
+<tr><td><b>Pangkat pecahan</b></td><td>$a^{\\frac mn}=\\sqrt[n]{a^m}$</td></tr></table></div>
 <div class="box tip">Trik: faktorkan pangkat terkecil. $2^{10}+2^8=2^8(2^2+1)=5\\cdot2^8$.</div>
 <h3>Bentuk akar</h3>
-<ul><li>Sederhanakan: $\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt2$.</li><li>Rasionalisasi: $\\dfrac{a}{\\sqrt b-\\sqrt c}=\\dfrac{a(\\sqrt b+\\sqrt c)}{b-c}$.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Sederhanakan</b></td><td>$\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt2$.</td></tr>
+<tr><td><b>Rasionalisasi</b></td><td>$\\dfrac{a}{\\sqrt b-\\sqrt c}=\\dfrac{a(\\sqrt b+\\sqrt c)}{b-c}$.</td></tr></table></div>
 <h3>Sifat logaritma</h3>
 <p>$\\,{}^a\\log b=c \\iff a^c=b$ dengan $a>0,\\ a\\ne1,\\ b>0$.</p>
-<ul><li>$\\,{}^a\\log(bc)=\\,{}^a\\log b+\\,{}^a\\log c$, $\\;\\,{}^a\\log\\dfrac bc=\\,{}^a\\log b-\\,{}^a\\log c$</li><li>$\\,{}^a\\log b^n=n\\cdot\\,{}^a\\log b$, $\\;\\,{}^{a^m}\\log b^n=\\dfrac nm\\,{}^a\\log b$</li><li>Ganti basis: $\\,{}^a\\log b=\\dfrac{\\,{}^c\\log b}{\\,{}^c\\log a}$, dan $\\,{}^a\\log b\\cdot\\,{}^b\\log c=\\,{}^a\\log c$</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Sifat</th><th>Rumus</th></tr>
+<tr><td><b>Penjumlahan</b></td><td>$\\,{}^a\\log(bc)=\\,{}^a\\log b+\\,{}^a\\log c$</td></tr>
+<tr><td><b>Pengurangan</b></td><td>$\\,{}^a\\log\\dfrac bc=\\,{}^a\\log b-\\,{}^a\\log c$</td></tr>
+<tr><td><b>Pangkat</b></td><td>$\\,{}^a\\log b^n=n\\cdot\\,{}^a\\log b$, $\\;\\,{}^{a^m}\\log b^n=\\dfrac nm\\,{}^a\\log b$</td></tr>
+<tr><td><b>Ganti basis</b></td><td>$\\,{}^a\\log b=\\dfrac{\\,{}^c\\log b}{\\,{}^c\\log a}$</td></tr>
+<tr><td><b>Rantai</b></td><td>$\\,{}^a\\log b\\cdot\\,{}^b\\log c=\\,{}^a\\log c$</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Nilai dari $\\dfrac{2^{10}+2^{8}}{2^{9}-2^{7}}$ adalah ...`,
   o: ['$\\dfrac{10}{3}$', '$\\dfrac53$', '$2$', '$4$', '$3$'], a: 0,
@@ -44,9 +55,14 @@ latihan: [
 html: `<h3>Sistem persamaan linear</h3>
 <p>Gunakan eliminasi atau substitusi. Trik cepat: bila koefisien "bertukar" ($2x+3y$ dan $3x+2y$), <b>jumlahkan</b> dan <b>kurangkan</b> kedua persamaan.</p>
 <h3>Persamaan kuadrat $ax^2+bx+c=0$</h3>
-<ul><li>$x_1+x_2=-\\dfrac ba$, $\\;x_1x_2=\\dfrac ca$</li><li>Diskriminan $D=b^2-4ac$: $D>0$ dua akar real berbeda, $D=0$ akar kembar, $D<0$ tidak ada akar real.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / keterangan</th></tr>
+<tr><td><b>Jumlah & hasil kali akar</b></td><td>$x_1+x_2=-\\dfrac ba$, $\\;x_1x_2=\\dfrac ca$</td></tr>
+<tr><td><b>Diskriminan</b></td><td>$D=b^2-4ac$</td></tr>
+<tr><td><b>$D>0$</b></td><td>dua akar real berbeda</td></tr>
+<tr><td><b>$D=0$</b></td><td>akar kembar</td></tr>
+<tr><td><b>$D<0$</b></td><td>tidak ada akar real</td></tr></table></div>
 <h3>Pertidaksamaan</h3>
-<ol><li>Pindahkan semua ke satu ruas, sehingga ruas kanan $0$.</li><li>Cari pembuat nol, lalu uji tanda pada garis bilangan.</li><li>Pecahan: penyebut <b>tidak boleh nol</b>, jadi titik penyebut selalu bulatan kosong.</li><li>Nilai mutlak: $|x|<a \\iff -a<x<a$; $\\;|x|>a\\iff x<-a$ atau $x>a$.</li></ol>`,
+<ol><li>Pindahkan semua ke satu ruas, sehingga ruas kanan $0$.</li><li>Cari pembuat nol, lalu uji tanda pada garis bilangan.</li><li>Pecahan: penyebut <b>tidak boleh nol</b>, jadi titik penyebut selalu bulatan kosong.</li><li>Nilai mutlak: $|x|<a \\iff -a<x<a$\\; $\\;|x|>a\\iff x<-a$ atau $x>a$.</li></ol>`,
 contoh: [
 { d: 2, q: `Harga 2 buku dan 3 pena Rp19.000, sedangkan harga 3 buku dan 2 pena Rp21.000. Harga 4 buku dan 1 pena adalah ...`,
   o: ['Rp21.000', 'Rp22.000', 'Rp23.000', 'Rp24.000', 'Rp25.000'], a: 2,
@@ -76,9 +92,16 @@ latihan: [
 
 { id: 'fungsi', judul: 'Fungsi: komposisi, invers, dan fungsi kuadrat', ring: 'Fungsi komposisi, fungsi invers, titik puncak, dan nilai optimum.',
 html: `<h3>Komposisi dan invers</h3>
-<ul><li>$(f\\circ g)(x)=f(g(x))$: kerjakan $g$ dulu, baru $f$.</li><li>Invers: tulis $y=f(x)$, nyatakan $x$ dalam $y$, lalu tukar.</li><li>Rumus cepat: jika $f(x)=\\dfrac{ax+b}{cx+d}$ maka $f^{-1}(x)=\\dfrac{-dx+b}{cx-a}$.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Cara / rumus</th></tr>
+<tr><td><b>Komposisi</b></td><td>$(f\\circ g)(x)=f(g(x))$: kerjakan $g$ dulu, baru $f$.</td></tr>
+<tr><td><b>Invers</b></td><td>Tulis $y=f(x)$, nyatakan $x$ dalam $y$, lalu tukar.</td></tr>
+<tr><td><b>Invers pecahan</b></td><td>$f(x)=\\dfrac{ax+b}{cx+d}\\Rightarrow f^{-1}(x)=\\dfrac{-dx+b}{cx-a}$</td></tr></table></div>
 <h3>Fungsi kuadrat $f(x)=ax^2+bx+c$</h3>
-<ul><li>Sumbu simetri $x_p=-\\dfrac b{2a}$, nilai optimum $y_p=f(x_p)=-\\dfrac D{4a}$.</li><li>$a>0$ terbuka ke atas (nilai minimum); $a<0$ terbuka ke bawah (nilai maksimum).</li><li>Bila diketahui titik potong sumbu $x$ $(x_1,0),(x_2,0)$: $f(x)=a(x-x_1)(x-x_2)$.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / keterangan</th></tr>
+<tr><td><b>Sumbu simetri</b></td><td>$x_p=-\\dfrac b{2a}$</td></tr>
+<tr><td><b>Nilai optimum</b></td><td>$y_p=f(x_p)=-\\dfrac D{4a}$</td></tr>
+<tr><td><b>Arah grafik</b></td><td>$a>0$ terbuka ke atas (minimum); $a<0$ terbuka ke bawah (maksimum).</td></tr>
+<tr><td><b>Dari titik potong sumbu $x$</b></td><td>$f(x)=a(x-x_1)(x-x_2)$</td></tr></table></div>
 <div class="box tip">Soal cerita "keuntungan maksimum" atau "luas maksimum" hampir selalu fungsi kuadrat: cari titik puncaknya.</div>`,
 contoh: [
 { d: 2, q: `Diketahui $f(x)=2x+1$ dan $g(x)=x^2-3$. Nilai $(g\\circ f)(2)-(f\\circ g)(2)$ adalah ...`,
@@ -143,9 +166,17 @@ latihan: [
 
 { id: 'geometri', judul: 'Geometri dan persamaan garis', ring: 'Gradien, garis sejajar/tegak lurus, jarak, Pythagoras, luas, dan volume.',
 html: `<h3>Persamaan garis</h3>
-<ul><li>Gradien dari dua titik: $m=\\dfrac{y_2-y_1}{x_2-x_1}$; dari $ax+by+c=0$: $m=-\\dfrac ab$.</li><li>Melalui $(x_1,y_1)$ bergradien $m$: $y-y_1=m(x-x_1)$.</li><li>Sejajar: $m_1=m_2$. Tegak lurus: $m_1\\cdot m_2=-1$.</li><li>Jarak dua titik: $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus</th></tr>
+<tr><td><b>Gradien dua titik</b></td><td>$m=\\dfrac{y_2-y_1}{x_2-x_1}$</td></tr>
+<tr><td><b>Gradien dari $ax+by+c=0$</b></td><td>$m=-\\dfrac ab$</td></tr>
+<tr><td><b>Persamaan garis</b></td><td>$y-y_1=m(x-x_1)$</td></tr>
+<tr><td><b>Sejajar / tegak lurus</b></td><td>$m_1=m_2$ / $m_1\\cdot m_2=-1$</td></tr>
+<tr><td><b>Jarak dua titik</b></td><td>$\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$</td></tr></table></div>
 <h3>Bangun datar dan ruang</h3>
-<ul><li>Tripel Pythagoras: 3-4-5, 5-12-13, 8-15-17, 7-24-25 (dan kelipatannya).</li><li>Segitiga siku-siku: jari-jari lingkaran luar = setengah hipotenusa.</li><li>Lingkaran: $L=\\pi r^2$, $K=2\\pi r$. Kubus: $V=s^3$, $L=6s^2$, diagonal ruang $s\\sqrt3$. Tabung: $V=\\pi r^2t$.</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Tripel Pythagoras</b></td><td>3-4-5, 5-12-13, 8-15-17, 7-24-25 (dan kelipatannya).</td></tr>
+<tr><td><b>Segitiga siku-siku</b></td><td>jari-jari lingkaran luar = setengah hipotenusa.</td></tr>
+<tr><td><b>Lingkaran</b></td><td>$L=\\pi r^2$, $K=2\\pi r$. Kubus: $V=s^3$, $L=6s^2$, diagonal ruang $s\\sqrt3$. Tabung: $V=\\pi r^2t$.</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Garis $g$ melalui $(1,2)$ dan $(3,8)$. Persamaan garis yang melalui $(2,1)$ dan tegak lurus $g$ adalah ...`,
   o: ['$x+3y=5$', '$3x-y=5$', '$x-3y=-1$', '$3x+y=7$', '$x+3y=7$'], a: 0,
@@ -174,9 +205,17 @@ latihan: [
 
 { id: 'statistika', judul: 'Statistika', ring: 'Rata-rata, median, modus, kuartil, rata-rata gabungan, dan perubahan data.',
 html: `<h3>Ukuran pemusatan</h3>
-<ul><li>Rata-rata $\\bar x=\\dfrac{\\sum x}{n}$. Rata-rata gabungan: $\\bar x=\\dfrac{n_1\\bar x_1+n_2\\bar x_2}{n_1+n_2}$.</li><li>Median: nilai tengah data terurut. Modus: nilai paling sering muncul.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Ukuran</th><th>Rumus / arti</th></tr>
+<tr><td><b>Rata-rata</b></td><td>$\\bar x=\\dfrac{\\sum x}{n}$</td></tr>
+<tr><td><b>Rata-rata gabungan</b></td><td>$\\bar x=\\dfrac{n_1\\bar x_1+n_2\\bar x_2}{n_1+n_2}$</td></tr>
+<tr><td><b>Median</b></td><td>nilai tengah data terurut</td></tr>
+<tr><td><b>Modus</b></td><td>nilai yang paling sering muncul</td></tr></table></div>
 <h3>Ukuran letak dan penyebaran</h3>
-<ul><li>Kuartil $Q_1, Q_2, Q_3$ membagi data menjadi empat bagian. Jangkauan $=x_{maks}-x_{min}$; jangkauan antarkuartil $=Q_3-Q_1$.</li><li>Simpangan baku mengukur seberapa jauh data menyebar dari rata-rata.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Ukuran</th><th>Rumus / arti</th></tr>
+<tr><td><b>Kuartil</b></td><td>$Q_1, Q_2, Q_3$ membagi data menjadi empat bagian</td></tr>
+<tr><td><b>Jangkauan</b></td><td>$x_{maks}-x_{min}$</td></tr>
+<tr><td><b>Jangkauan antarkuartil</b></td><td>$Q_3-Q_1$</td></tr>
+<tr><td><b>Simpangan baku</b></td><td>seberapa jauh data menyebar dari rata-rata</td></tr></table></div>
 <h3>Transformasi data</h3>
 <table class="t"><tr><th>Setiap data</th><th>Rata-rata, median, modus</th><th>Jangkauan, simpangan baku</th></tr>
 <tr><td>ditambah $k$</td><td>bertambah $k$</td><td>tetap</td></tr>
@@ -211,10 +250,19 @@ latihan: [
 
 { id: 'peluang', judul: 'Kaidah pencacahan dan peluang', ring: 'Aturan perkalian, permutasi, kombinasi, peluang kejadian, dan peluang bersyarat.',
 html: `<h3>Aturan pencacahan</h3>
-<ul><li><b>Aturan perkalian</b>: tahapan berurutan, kalikan banyak pilihan tiap tahap.</li><li><b>Permutasi</b> (urutan diperhatikan): $P(n,r)=\\dfrac{n!}{(n-r)!}$. Ada unsur sama: $\\dfrac{n!}{k_1!k_2!\\dots}$. Melingkar: $(n-1)!$.</li><li><b>Kombinasi</b> (urutan tidak diperhatikan): $C(n,r)=\\dfrac{n!}{r!(n-r)!}$.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Aturan</th><th>Kapan & rumus</th></tr>
+<tr><td><b>Aturan perkalian</b></td><td>tahapan berurutan: kalikan banyak pilihan tiap tahap</td></tr>
+<tr><td><b>Permutasi</b></td><td>urutan diperhatikan: $P(n,r)=\\dfrac{n!}{(n-r)!}$</td></tr>
+<tr><td><b>Permutasi unsur sama</b></td><td>$\\dfrac{n!}{k_1!k_2!\\dots}$</td></tr>
+<tr><td><b>Permutasi melingkar</b></td><td>$(n-1)!$</td></tr>
+<tr><td><b>Kombinasi</b></td><td>urutan tidak diperhatikan: $C(n,r)=\\dfrac{n!}{r!(n-r)!}$</td></tr></table></div>
 <div class="box tip">Tanya diri sendiri: jika dua orang terpilih bertukar posisi, apakah hasilnya berbeda? Jika ya (ketua–wakil), pakai permutasi. Jika tidak (anggota tim), pakai kombinasi.</div>
 <h3>Peluang</h3>
-<ul><li>$P(A)=\\dfrac{n(A)}{n(S)}$, $\\;P(A^c)=1-P(A)$.</li><li>"Paling sedikit satu": hitung $1-P(\\text{tidak ada sama sekali})$.</li><li>Kejadian bertahap (pohon peluang): kalikan sepanjang cabang, jumlahkan antarcabang.</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / cara</th></tr>
+<tr><td><b>Peluang</b></td><td>$P(A)=\\dfrac{n(A)}{n(S)}$</td></tr>
+<tr><td><b>Komplemen</b></td><td>$P(A^c)=1-P(A)$</td></tr>
+<tr><td><b>Paling sedikit satu</b></td><td>$1-P(\\text{tidak ada sama sekali})$</td></tr>
+<tr><td><b>Bertahap (pohon)</b></td><td>kalikan sepanjang cabang, jumlahkan antarcabang</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Banyak susunan huruf dari kata KARTU jika huruf K harus di posisi pertama adalah ...`,
   o: ['12', '24', '60', '96', '120'], a: 1,
@@ -268,7 +316,7 @@ P = $x$
 Q = $4$
 Hubungan P dan Q yang tepat adalah ...`,
   o: ['P > Q', 'Q > P', 'P = Q', 'Informasi yang diberikan tidak cukup untuk memutuskan'], a: 3,
-  e: `$x=4$ atau $x=-4$. Jika $x=4$, $P=Q$; jika $x=-4$, $Q>P$. Tidak dapat ditentukan.` },
+  e: `$x=4$ atau $x=-4$. Jika $x=4$, $P=Q$\\; jika $x=-4$, $Q>P$. Tidak dapat ditentukan.` },
 { d: 1, q: `P = 25% dari 80
 Q = 80% dari 25
 Hubungan P dan Q yang tepat adalah ...`,

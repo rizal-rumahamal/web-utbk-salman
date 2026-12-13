@@ -6,9 +6,16 @@ topik: [
 
 { id: 'simpulan', judul: 'Gagasan utama, simpulan, dan judul', ring: 'Ide pokok teks, simpulan yang sah, ringkasan, dan judul yang tepat.',
 html: `<h3>Tiga level pemahaman</h3>
-<ol><li><b>Ide pokok paragraf</b>: inti satu paragraf.</li><li><b>Gagasan utama teks</b>: benang merah semua paragraf.</li><li><b>Simpulan</b>: pernyataan yang dapat ditarik dari teks, termasuk gabungan informasi beberapa paragraf.</li></ol>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Ide pokok paragraf</b></td><td>inti satu paragraf.</td></tr>
+<tr><td><b>Gagasan utama teks</b></td><td>benang merah semua paragraf.</td></tr>
+<tr><td><b>Simpulan</b></td><td>pernyataan yang dapat ditarik dari teks, termasuk gabungan informasi beberapa paragraf.</td></tr></table></div>
 <h3>Ciri pilihan yang salah</h3>
-<ul><li><b>Terlalu sempit</b>: hanya mewakili satu paragraf atau satu contoh.</li><li><b>Terlalu luas</b>: membahas lebih dari isi teks.</li><li><b>Berlebihan</b>: memakai kata mutlak (<i>selalu, pasti, satu-satunya, semua</i>) yang tidak didukung teks.</li><li><b>Membalik hubungan</b> sebab-akibat.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Jebakan</th><th>Ciri</th></tr>
+<tr><td><b>Terlalu sempit</b></td><td>hanya mewakili satu paragraf atau satu contoh</td></tr>
+<tr><td><b>Terlalu luas</b></td><td>membahas lebih dari isi teks</td></tr>
+<tr><td><b>Berlebihan</b></td><td>memakai kata mutlak (<i>selalu, pasti, satu-satunya, semua</i>) yang tidak didukung teks</td></tr>
+<tr><td><b>Membalik hubungan</b></td><td>sebab-akibat ditukar</td></tr></table></div>
 <h3>Judul yang tepat</h3>
 <p>Judul mewakili <b>seluruh</b> isi teks, singkat, dan menarik. Uji: apakah semua paragraf masuk ke dalam payung judul tersebut?</p>`,
 contoh: [
@@ -108,7 +115,11 @@ html: `<h3>Fakta vs opini</h3>
 <tr><td>Contoh: "Jembatan itu dibangun pada 2015."</td><td>Penanda: <i>seharusnya, sebaiknya, menurut saya, tampaknya, paling, terlalu, mungkin</i></td></tr></table>
 <div class="box warn">Kutipan pendapat seseorang ("Menurut ahli, X berbahaya") adalah <b>fakta</b> bahwa ahli berkata demikian, tetapi isinya tetap <b>opini</b>. Baca pertanyaan dengan cermat.</div>
 <h3>Tujuan penulis</h3>
-<ul><li><b>Menginformasikan</b>: menyajikan data secara netral.</li><li><b>Meyakinkan/membujuk</b>: ada argumen, ajakan, dan bukti untuk satu sisi.</li><li><b>Mengkritik</b>: menunjukkan kelemahan suatu kebijakan/pihak.</li><li><b>Menghibur</b>: teks naratif ringan.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Menginformasikan</b></td><td>menyajikan data secara netral.</td></tr>
+<tr><td><b>Meyakinkan/membujuk</b></td><td>ada argumen, ajakan, dan bukti untuk satu sisi.</td></tr>
+<tr><td><b>Mengkritik</b></td><td>menunjukkan kelemahan suatu kebijakan/pihak.</td></tr>
+<tr><td><b>Menghibur</b></td><td>teks naratif ringan.</td></tr></table></div>
 <h3>Sikap/nada</h3>
 <p>Lihat kata bernilai rasa: <i>sayangnya, ironisnya, patut diapresiasi, keliru</i>. Sikap bisa mendukung, menolak, khawatir, skeptis, netral, atau optimis-kritis.</p>`,
 contoh: [
@@ -151,7 +162,9 @@ Pernyataan yang paling sesuai dengan pandangan penulis adalah ...`,
 { id: 'argumen', judul: 'Memperkuat, melemahkan, dan hubungan antarparagraf', ring: 'Menilai argumen dalam teks dan fungsi tiap paragraf.',
 html: `<h3>Menilai argumen</h3>
 <p>Uraikan argumen menjadi <b>klaim</b> (simpulan penulis) dan <b>bukti</b>. Lalu cari <b>asumsi</b>: hal yang harus benar agar bukti mendukung klaim.</p>
-<ul><li><b>Memperkuat</b>: menutup celah, menyingkirkan penjelasan lain, atau menambah data sejenis.</li><li><b>Melemahkan</b>: menunjukkan penyebab lain, data tidak representatif, atau hubungan terbalik.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Memperkuat</b></td><td>menutup celah, menyingkirkan penjelasan lain, atau menambah data sejenis.</td></tr>
+<tr><td><b>Melemahkan</b></td><td>menunjukkan penyebab lain, data tidak representatif, atau hubungan terbalik.</td></tr></table></div>
 <div class="box tip">Pilihan yang hanya "berkaitan dengan topik" belum tentu memperkuat. Tanyakan: apakah informasi ini membuat klaim <b>lebih mungkin</b> benar?</div>
 <h3>Fungsi paragraf</h3>
 <p>Paragraf dapat berfungsi sebagai: pengantar/latar, pemaparan masalah, bukti/data, contoh, sanggahan (pandangan lain), solusi, atau penutup/simpulan. Soal sering menanyakan "hubungan paragraf 2 dengan paragraf 1".</p>`,
@@ -197,13 +210,12 @@ Kelemahan utama argumen tersebut adalah ...`,
 
 { id: 'sastra', judul: 'Memahami teks sastra', ring: 'Watak tokoh, konflik, amanat, latar, sudut pandang, dan majas.',
 html: `<h3>Unsur intrinsik yang sering diuji</h3>
-<ul>
-<li><b>Watak tokoh</b>: disimpulkan dari tindakan, ucapan, pikiran, dan tanggapan tokoh lain (penggambaran tidak langsung).</li>
-<li><b>Konflik</b>: batin (dalam diri tokoh) atau sosial (dengan tokoh lain/lingkungan).</li>
-<li><b>Amanat</b>: pesan moral yang tersirat dari peristiwa; berupa nasihat umum.</li>
-<li><b>Sudut pandang</b>: orang pertama (<i>aku</i>) atau orang ketiga (<i>dia</i>, nama tokoh).</li>
-<li><b>Latar</b>: tempat, waktu, dan suasana.</li>
-</ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Watak tokoh</b></td><td>disimpulkan dari tindakan, ucapan, pikiran, dan tanggapan tokoh lain (penggambaran tidak langsung).</td></tr>
+<tr><td><b>Konflik</b></td><td>batin (dalam diri tokoh) atau sosial (dengan tokoh lain/lingkungan).</td></tr>
+<tr><td><b>Amanat</b></td><td>pesan moral yang tersirat dari peristiwa; berupa nasihat umum.</td></tr>
+<tr><td><b>Sudut pandang</b></td><td>orang pertama (<i>aku</i>) atau orang ketiga (<i>dia</i>, nama tokoh).</td></tr>
+<tr><td><b>Latar</b></td><td>tempat, waktu, dan suasana.</td></tr></table></div>
 <h3>Majas penting</h3>
 <table class="t"><tr><th>Majas</th><th>Ciri</th><th>Contoh</th></tr>
 <tr><td>Personifikasi</td><td>benda bersifat manusia</td><td>Angin berbisik di telingaku.</td></tr>

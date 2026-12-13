@@ -6,14 +6,13 @@ topik: [
 
 { id: 'makna', judul: 'Makna kata dan ungkapan dalam konteks', ring: 'Sinonim, antonim, makna kontekstual, polisemi, homonim, dan ungkapan.',
 html: `<h3>Jenis makna yang sering diuji</h3>
-<ul>
-<li><b>Makna leksikal</b>: makna kata seperti di kamus. <i>Kaki</i> = anggota badan untuk berjalan.</li>
-<li><b>Makna kontekstual</b>: makna kata dalam kalimat tertentu. <i>Kaki gunung</i> = bagian bawah gunung.</li>
-<li><b>Denotasi dan konotasi</b>: makna lugas lawan makna tambahan yang berisi nilai rasa (<i>wanita</i> vs <i>perempuan</i>, <i>gerombolan</i> bernilai rasa negatif).</li>
-<li><b>Polisemi</b>: satu kata dengan beberapa makna yang <b>masih berhubungan</b> (<i>kepala</i> sekolah, <i>kepala</i> surat).</li>
-<li><b>Homonim</b>: bentuk sama, makna <b>tidak berhubungan</b> (<i>bisa</i> ular, <i>bisa</i> datang). Homofon: bunyi sama, tulisan beda (<i>bank</i>, <i>bang</i>). Homograf: tulisan sama, lafal beda (<i>apel</i> buah, <i>apel</i> upacara).</li>
-<li><b>Hiponim dan hipernim</b>: <i>mawar</i> adalah hiponim dari <i>bunga</i>; <i>bunga</i> adalah hipernimnya.</li>
-</ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Makna leksikal</b></td><td>makna kata seperti di kamus. <i>Kaki</i> = anggota badan untuk berjalan.</td></tr>
+<tr><td><b>Makna kontekstual</b></td><td>makna kata dalam kalimat tertentu. <i>Kaki gunung</i> = bagian bawah gunung.</td></tr>
+<tr><td><b>Denotasi dan konotasi</b></td><td>makna lugas lawan makna tambahan yang berisi nilai rasa (<i>wanita</i> vs <i>perempuan</i>, <i>gerombolan</i> bernilai rasa negatif).</td></tr>
+<tr><td><b>Polisemi</b></td><td>satu kata dengan beberapa makna yang <b>masih berhubungan</b> (<i>kepala</i> sekolah, <i>kepala</i> surat).</td></tr>
+<tr><td><b>Homonim</b></td><td>bentuk sama, makna <b>tidak berhubungan</b> (<i>bisa</i> ular, <i>bisa</i> datang). Homofon: bunyi sama, tulisan beda (<i>bank</i>, <i>bang</i>). Homograf: tulisan sama, lafal beda (<i>apel</i> buah, <i>apel</i> upacara).</td></tr>
+<tr><td><b>Hiponim dan hipernim</b></td><td><i>mawar</i> adalah hiponim dari <i>bunga</i>; <i>bunga</i> adalah hipernimnya.</td></tr></table></div>
 <h3>Strategi soal "makna kata dalam teks"</h3>
 <ol><li>Tutup kata yang ditanya, lalu tebak kata pengganti dari kalimat di sekitarnya.</li><li>Uji setiap pilihan dengan <b>memasukkannya ke kalimat</b>. Pilihan yang benar tidak mengubah maksud kalimat.</li><li>Waspadai pilihan yang benar menurut kamus tetapi tidak cocok dengan konteks.</li></ol>
 <div class="box">Contoh: "Pemerintah <b>menggodok</b> aturan baru." Secara leksikal <i>menggodok</i> = merebus. Dalam konteks ini maknanya <b>membahas dan mematangkan</b>.</div>
@@ -67,7 +66,10 @@ html: `<h3>Imbuhan dan maknanya</h3>
 <p>Fonem awal <b>k, t, s, p</b> luluh bila mendapat me-/pe-: <i>kirim → mengirim, tulis → menulis, sapu → menyapu, pukul → memukul</i>. Pengecualian: kluster (<i>mentraktir, memproduksi, mengkritik</i>) dan beberapa kata serapan yang lazim tidak luluh (<i>mempunyai</i> tetap luluh, <i>mengkaji</i> dan <i>mengaji</i> berbeda makna).</p>
 <div class="box">Bandingkan: <b>pengkajian</b> (proses mengkaji, telaah) dan <b>pengajian</b> (kegiatan mengaji).</div>
 <h3>Proses lain</h3>
-<ul><li><b>Reduplikasi</b>: utuh (<i>rumah-rumah</i>), berimbuhan (<i>berlari-lari</i>), berubah bunyi (<i>sayur-mayur</i>), dwipurwa (<i>tetangga</i>). Maknanya bisa jamak, berulang, saling, atau menyerupai (<i>kuda-kuda</i>).</li><li><b>Pemajemukan</b>: <i>rumah sakit, kambing hitam</i>.</li><li><b>Kata serapan</b>: diserap dengan penyesuaian ejaan (<i>system → sistem, effective → efektif, quality → kualitas, analysis → analisis</i>).</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Reduplikasi</b></td><td>utuh (<i>rumah-rumah</i>), berimbuhan (<i>berlari-lari</i>), berubah bunyi (<i>sayur-mayur</i>), dwipurwa (<i>tetangga</i>). Maknanya bisa jamak, berulang, saling, atau menyerupai (<i>kuda-kuda</i>).</td></tr>
+<tr><td><b>Pemajemukan</b></td><td><i>rumah sakit, kambing hitam</i>.</td></tr>
+<tr><td><b>Kata serapan</b></td><td>diserap dengan penyesuaian ejaan (<i>system → sistem, effective → efektif, quality → kualitas, analysis → analisis</i>).</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Imbuhan <b>ke-an</b> pada kata berikut yang bermakna "terlalu" adalah ...`,
   o: ['kehujanan', 'kebesaran', 'keadilan', 'kedatangan', 'kepulauan'], a: 1,
@@ -99,7 +101,11 @@ Makna kedua bentuk ulang bercetak tebal secara berurutan adalah ...`,
 { id: 'gagasan', judul: 'Gagasan utama dan hubungan antarkalimat', ring: 'Kalimat utama, gagasan pokok, informasi pendukung, hubungan sebab-akibat, pertentangan, dan perincian.',
 html: `<h3>Menentukan gagasan utama</h3>
 <p>Gagasan utama adalah inti yang dijelaskan oleh seluruh paragraf. Letak kalimat utama:</p>
-<ul><li><b>Deduktif</b>: di awal paragraf.</li><li><b>Induktif</b>: di akhir, biasanya diawali <i>jadi, dengan demikian, oleh karena itu</i>.</li><li><b>Campuran</b>: di awal dan ditegaskan lagi di akhir.</li><li><b>Ineratif</b>: di tengah paragraf.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Deduktif</b></td><td>di awal paragraf.</td></tr>
+<tr><td><b>Induktif</b></td><td>di akhir, biasanya diawali <i>jadi, dengan demikian, oleh karena itu</i>.</td></tr>
+<tr><td><b>Campuran</b></td><td>di awal dan ditegaskan lagi di akhir.</td></tr>
+<tr><td><b>Ineratif</b></td><td>di tengah paragraf.</td></tr></table></div>
 <div class="box tip">Uji: kalimat utama bersifat <b>umum</b>, dan kalimat lain menjawab "mengapa/bagaimana/contohnya apa" tentang kalimat itu. Jika suatu kalimat bisa dihapus tanpa mengubah inti paragraf, itu kalimat penjelas.</div>
 <h3>Hubungan antarkalimat</h3>
 <table class="t"><tr><th>Hubungan</th><th>Penanda</th></tr>
@@ -147,7 +153,9 @@ Hubungan isi paragraf 2 terhadap paragraf 1 adalah ...`,
 
 { id: 'kepaduan', judul: 'Kepaduan paragraf dan struktur teks', ring: 'Kohesi, koherensi, kalimat sumbang, urutan kalimat, dan pola pengembangan paragraf.',
 html: `<h3>Paragraf yang padu</h3>
-<ul><li><b>Kohesi</b> (kepaduan bentuk): kalimat-kalimat tersambung dengan penanda bahasa, misalnya kata ganti (<i>ia, tersebut, hal itu</i>), pengulangan kata kunci, sinonim, dan konjungsi antarkalimat.</li><li><b>Koherensi</b> (kepaduan makna): semua kalimat membahas satu gagasan dan urutannya logis.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Aspek</th><th>Penjelasan</th></tr>
+<tr><td><b>Kohesi (kepaduan bentuk)</b></td><td>kalimat tersambung dengan penanda bahasa: kata ganti (<i>ia, tersebut, hal itu</i>), pengulangan kata kunci, sinonim, dan konjungsi antarkalimat</td></tr>
+<tr><td><b>Koherensi (kepaduan makna)</b></td><td>semua kalimat membahas satu gagasan dan urutannya logis</td></tr></table></div>
 <div class="box"><b>Kalimat sumbang</b> adalah kalimat yang tidak mendukung gagasan utama. Ciri khasnya: topiknya bergeser, misalnya paragraf tentang manfaat bersepeda tiba-tiba membahas harga sepeda impor.</div>
 <h3>Menyusun urutan kalimat</h3>
 <ol><li>Cari kalimat <b>pembuka</b>: berisi topik umum dan <b>tidak</b> diawali kata rujukan (<i>hal ini, oleh karena itu, selain itu</i>).</li><li>Kalimat yang memuat <i>tersebut, itu, ini</i> pasti didahului kalimat yang menyebut hal yang dirujuk.</li><li>Kalimat dengan <i>jadi, dengan demikian</i> biasanya di akhir.</li></ol>

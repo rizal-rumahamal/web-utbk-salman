@@ -6,16 +6,17 @@ topik: [
 
 { id: 'ejaan', judul: 'Huruf kapital, huruf miring, dan penulisan kata', ring: 'Aturan EYD V: kapital, miring, tebal, kata depan, partikel, gabungan kata, dan angka.',
 html: `<h3>Huruf kapital: yang paling sering diuji</h3>
-<ul>
-<li>Nama <b>geografi</b> yang diikuti nama diri: <i>Sungai Musi, Danau Toba</i>. Tanpa nama diri ditulis kecil: <i>mandi di sungai</i>.</li>
-<li>Nama <b>jabatan</b> kapital bila diikuti nama orang/instansi atau dipakai sebagai sapaan: <i>Gubernur Jawa Barat, Presiden Joko Widodo</i>. Tanpa itu kecil: <i>Ia dilantik menjadi gubernur</i>.</li>
-<li><b>Hari raya dan peristiwa sejarah</b> kapital: <i>Idulfitri, Proklamasi Kemerdekaan</i>. Peristiwa umum kecil: <i>perang dunia</i>.</li>
-<li>Nama <b>bangsa, suku, bahasa</b> kapital, tetapi bentuk turunannya kecil: <i>bahasa Jawa</i>, <i>kejawa-jawaan</i>.</li>
-<li>Kata <b>sapaan kekerabatan</b> kapital bila dipakai menyapa: <i>"Kapan Ibu datang?"</i>. Bukan sapaan: <i>ibu saya</i>.</li>
-<li>Judul buku/karangan: setiap kata kapital kecuali kata tugas (<i>di, ke, dari, dan, yang, untuk</i>) yang tidak di awal.</li>
-</ul>
+<div class="tw"><table class="t kv"><tr><th>Kaidah</th><th>Contoh</th></tr>
+<tr><td><b>Nama geografi + nama diri → kapital</b></td><td><i>Sungai Musi, Danau Toba</i>; tanpa nama diri kecil: <i>mandi di sungai</i></td></tr>
+<tr><td><b>Jabatan + nama orang/instansi, atau sapaan → kapital</b></td><td><i>Gubernur Jawa Barat, Presiden Joko Widodo</i>; tanpa itu kecil: <i>dilantik menjadi gubernur</i></td></tr>
+<tr><td><b>Hari raya & peristiwa sejarah → kapital</b></td><td><i>Idulfitri, Proklamasi Kemerdekaan</i>; peristiwa umum kecil: <i>perang dunia</i></td></tr>
+<tr><td><b>Bangsa, suku, bahasa → kapital; turunannya kecil</b></td><td><i>bahasa Jawa</i>, <i>kejawa-jawaan</i></td></tr>
+<tr><td><b>Sapaan kekerabatan → kapital bila menyapa</b></td><td><i>"Kapan Ibu datang?"</i>; bukan sapaan: <i>ibu saya</i></td></tr>
+<tr><td><b>Judul buku/karangan</b></td><td>setiap kata kapital kecuali kata tugas (<i>di, ke, dari, dan, yang, untuk</i>) yang tidak di awal</td></tr></table></div>
 <h3>Huruf miring dan tebal</h3>
-<ul><li>Miring: judul buku/surat kabar dalam kalimat, istilah asing/daerah yang belum diserap (<i>online</i>, <i>gotong royong</i> tidak perlu), dan nama ilmiah (<i>Oryza sativa</i>).</li><li>Tebal: menegaskan bagian tulisan yang sudah miring, serta judul dan subjudul.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Miring</b></td><td>judul buku/surat kabar dalam kalimat, istilah asing/daerah yang belum diserap (<i>online</i>, <i>gotong royong</i> tidak perlu), dan nama ilmiah (<i>Oryza sativa</i>).</td></tr>
+<tr><td><b>Tebal</b></td><td>menegaskan bagian tulisan yang sudah miring, serta judul dan subjudul.</td></tr></table></div>
 <h3>Penulisan kata</h3>
 <table class="t"><tr><th>Aturan</th><th>Benar</th></tr>
 <tr><td>Kata depan <b>di, ke, dari</b> dipisah</td><td>di rumah, ke pasar</td></tr>
@@ -55,18 +56,21 @@ Kalimat yang penulisan huruf kapitalnya sudah tepat adalah ...`,
 
 { id: 'tanda', judul: 'Tanda baca', ring: 'Koma, titik koma, titik dua, tanda hubung, tanda pisah, dan tanda petik.',
 html: `<h3>Tanda koma (,)</h3>
-<ul>
-<li>Di antara unsur perincian: <i>buku, pensil, dan penggaris</i>.</li>
-<li>Sebelum konjungsi pertentangan <b>tetapi, melainkan, sedangkan</b>: <i>Ia pintar, tetapi malas.</i></li>
-<li>Memisahkan <b>anak kalimat yang mendahului induk kalimat</b>: <i>Jika hujan, kami tidak berangkat.</i> Bila induk kalimat di depan, tidak ada koma: <i>Kami tidak berangkat jika hujan.</i></li>
-<li>Setelah <b>konjungsi antarkalimat</b>: <i>Oleh karena itu, ...; Namun, ...; Selain itu, ...</i></li>
-<li>Sebelum dan sesudah <b>keterangan aposisi</b>: <i>Bu Sari, guru biologi kami, pindah ke Bogor.</i></li>
-<li>Di antara nama orang dan singkatan gelar: <i>Budi Santoso, S.Pd.</i></li>
-</ul>
+<div class="tw"><table class="t kv"><tr><th>Aturan</th><th>Contoh</th></tr>
+<tr><td>Di antara unsur perincian</td><td><i>buku, pensil, dan penggaris</i>.</td></tr>
+<tr><td>Sebelum konjungsi pertentangan <b>tetapi, melainkan, sedangkan</b></td><td><i>Ia pintar, tetapi malas.</i></td></tr>
+<tr><td>Memisahkan <b>anak kalimat yang mendahului induk kalimat</b></td><td><i>Jika hujan, kami tidak berangkat.</i> Bila induk kalimat di depan, tidak ada koma: <i>Kami tidak berangkat jika hujan.</i></td></tr>
+<tr><td>Setelah <b>konjungsi antarkalimat</b></td><td><i>Oleh karena itu, ...; Namun, ...; Selain itu, ...</i></td></tr>
+<tr><td>Sebelum dan sesudah <b>keterangan aposisi</b></td><td><i>Bu Sari, guru biologi kami, pindah ke Bogor.</i></td></tr>
+<tr><td>Di antara nama orang dan singkatan gelar</td><td><i>Budi Santoso, S.Pd.</i></td></tr></table></div>
 <h3>Titik koma (;) dan titik dua (:)</h3>
-<ul><li><b>;</b> memisahkan unsur perincian yang sudah memuat koma, atau menggantikan konjungsi di antara dua klausa setara.</li><li><b>:</b> dipakai sebelum perincian bila didahului pernyataan lengkap: <i>Kita memerlukan perabot: kursi, meja, dan lemari.</i> Tidak dipakai bila perincian merupakan pelengkap yang mengakhiri pernyataan: <i>Kita memerlukan kursi, meja, dan lemari.</i></li></ul>
+<div class="tw"><table class="t kv"><tr><th>Tanda</th><th>Penggunaan</th></tr>
+<tr><td><b>Titik koma ( ; )</b></td><td>memisahkan unsur perincian yang sudah memuat koma, atau menggantikan konjungsi di antara dua klausa setara</td></tr>
+<tr><td><b>Titik dua ( : )</b></td><td>sebelum perincian bila didahului pernyataan lengkap: <i>Kita memerlukan perabot: kursi, meja, dan lemari.</i> Tidak dipakai bila perincian adalah pelengkap: <i>Kita memerlukan kursi, meja, dan lemari.</i></td></tr></table></div>
 <h3>Tanda hubung (-) dan tanda pisah (—)</h3>
-<ul><li>Tanda hubung: kata ulang (<i>anak-anak</i>), bagian kata dengan unsur kapital (<i>se-Indonesia</i>), angka dengan -an (<i>tahun 2020-an</i>).</li><li>Tanda pisah: mengapit keterangan tambahan atau berarti "sampai dengan" (<i>2020—2025</i>, <i>Jakarta—Bandung</i>).</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Tanda hubung</b></td><td>kata ulang (<i>anak-anak</i>), bagian kata dengan unsur kapital (<i>se-Indonesia</i>), angka dengan -an (<i>tahun 2020-an</i>).</td></tr>
+<tr><td><b>Tanda pisah</b></td><td>mengapit keterangan tambahan atau berarti "sampai dengan" (<i>2020—2025</i>, <i>Jakarta—Bandung</i>).</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Kalimat yang penggunaan tanda komanya TEPAT adalah ...`,
   o: ['Kami tidak berangkat, karena hujan deras.', 'Meskipun lelah, ia tetap menyelesaikan tugasnya.', 'Ia rajin belajar sehingga, nilainya bagus.', 'Adik membeli: buku, pensil, dan penghapus.', 'Saya ingin datang tetapi, tidak sempat.'], a: 1,
@@ -107,11 +111,10 @@ html: `<h3>Kata baku yang sering diuji</h3>
 <tr><td>sekadar</td><td>sekedar</td><td>efektif</td><td>efektip</td></tr>
 <tr><td>memengaruhi</td><td>mempengaruhi</td><td>ekstrem</td><td>ekstrim</td></tr></table>
 <h3>Ketepatan diksi</h3>
-<ul>
-<li><b>Pasangan kata yang sering tertukar</b>: <i>mengubah</i> (menjadikan lain) vs <i>merubah</i> (tidak baku); <i>acuh</i> (peduli) vs <i>acuh tak acuh</i> (tidak peduli); <i>bergeming</i> (diam saja, tidak bergerak); <i>seronok</i> (menyenangkan hati).</li>
-<li><b>Pasangan konjungsi</b>: <i>baik ... maupun</i>, <i>bukan ... melainkan</i>, <i>tidak ... tetapi</i>, <i>entah ... entah</i>.</li>
-<li><b>Kata depan</b>: <i>di/pada</i> untuk tempat/waktu, <i>kepada</i> untuk orang, <i>terhadap</i> untuk sasaran sikap.</li>
-</ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Pasangan kata yang sering tertukar</b></td><td><i>mengubah</i> (menjadikan lain) vs <i>merubah</i> (tidak baku); <i>acuh</i> (peduli) vs <i>acuh tak acuh</i> (tidak peduli); <i>bergeming</i> (diam saja, tidak bergerak); <i>seronok</i> (menyenangkan hati).</td></tr>
+<tr><td><b>Pasangan konjungsi</b></td><td><i>baik ... maupun</i>, <i>bukan ... melainkan</i>, <i>tidak ... tetapi</i>, <i>entah ... entah</i>.</td></tr>
+<tr><td><b>Kata depan</b></td><td><i>di/pada</i> untuk tempat/waktu, <i>kepada</i> untuk orang, <i>terhadap</i> untuk sasaran sikap.</td></tr></table></div>
 <div class="box warn">Bentuk <b>bukan ... tetapi</b> salah pasangan. Gunakan <b>bukan ... melainkan</b> atau <b>tidak ... tetapi</b>.</div>`,
 contoh: [
 { d: 2, q: `Kalimat yang seluruh katanya baku adalah ...`,
@@ -145,14 +148,13 @@ Kata depan yang paling tepat adalah ...`,
 
 { id: 'efektif', judul: 'Kalimat efektif', ring: 'Kesepadanan struktur, kehematan, kesejajaran, kelogisan, dan ketepatan.',
 html: `<h3>Ciri kalimat efektif</h3>
-<ol>
-<li><b>Kesepadanan</b>: subjek dan predikat jelas. Jangan meletakkan kata depan di depan subjek. <i>✗ Bagi siswa yang terlambat harus melapor.</i> → <i>✓ Siswa yang terlambat harus melapor.</i></li>
-<li><b>Kehematan</b>: tidak ada kata mubazir atau pleonasme. <i>✗ para siswa-siswa, sangat indah sekali, naik ke atas, agar supaya, demi untuk, adalah merupakan.</i></li>
-<li><b>Kesejajaran (paralelisme)</b>: unsur yang sejajar memakai bentuk sama. <i>✗ Kegiatannya meliputi pengecatan, memasang lampu, dan menyapu.</i> → <i>✓ pengecatan, pemasangan lampu, dan penyapuan.</i></li>
-<li><b>Kelogisan</b>: makna dapat diterima nalar. <i>✗ Waktu dan tempat kami persilakan.</i> → <i>✓ Bapak kepala sekolah kami persilakan.</i></li>
-<li><b>Ketepatan</b>: pilihan kata dan ejaan benar.</li>
-<li><b>Kecermatan</b>: tidak menimbulkan tafsiran ganda. <i>✗ Mahasiswa perguruan tinggi yang terkenal itu ...</i> (yang terkenal mahasiswa atau perguruan tingginya?).</li>
-</ol>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Kesepadanan</b></td><td>subjek dan predikat jelas. Jangan meletakkan kata depan di depan subjek. <i>✗ Bagi siswa yang terlambat harus melapor.</i> → <i>✓ Siswa yang terlambat harus melapor.</i></td></tr>
+<tr><td><b>Kehematan</b></td><td>tidak ada kata mubazir atau pleonasme. <i>✗ para siswa-siswa, sangat indah sekali, naik ke atas, agar supaya, demi untuk, adalah merupakan.</i></td></tr>
+<tr><td><b>Kesejajaran (paralelisme)</b></td><td>unsur yang sejajar memakai bentuk sama. <i>✗ Kegiatannya meliputi pengecatan, memasang lampu, dan menyapu.</i> → <i>✓ pengecatan, pemasangan lampu, dan penyapuan.</i></td></tr>
+<tr><td><b>Kelogisan</b></td><td>makna dapat diterima nalar. <i>✗ Waktu dan tempat kami persilakan.</i> → <i>✓ Bapak kepala sekolah kami persilakan.</i></td></tr>
+<tr><td><b>Ketepatan</b></td><td>pilihan kata dan ejaan benar.</td></tr>
+<tr><td><b>Kecermatan</b></td><td>tidak menimbulkan tafsiran ganda. <i>✗ Mahasiswa perguruan tinggi yang terkenal itu ...</i> (yang terkenal mahasiswa atau perguruan tingginya?).</td></tr></table></div>
 <div class="box tip">Cara cepat mencari subjek: tanyakan "siapa/apa yang ...?" terhadap predikat. Jika jawabannya diawali <i>bagi, untuk, dengan, di, dalam, kepada</i>, kalimat itu tidak bersubjek.</div>`,
 contoh: [
 { d: 2, q: `Kalimat yang EFEKTIF adalah ...`,
@@ -191,7 +193,12 @@ html: `<h3>Konjungsi intrakalimat vs antarkalimat</h3>
 <tr><td>Antarkalimat</td><td>oleh karena itu, namun, selain itu, dengan demikian, akan tetapi, bahkan</td><td>di awal kalimat, diikuti koma</td></tr></table>
 <div class="box warn"><i>Sehingga</i> dan <i>karena</i> adalah konjungsi intrakalimat; jangan dipakai di awal kalimat baru sebagai penghubung dengan kalimat sebelumnya. <i>✗ Hujan turun deras. Sehingga jalan banjir.</i></div>
 <h3>Memilih konjungsi</h3>
-<ul><li>Sebab → akibat: <i>sehingga, oleh karena itu, akibatnya</i>.</li><li>Akibat → sebab: <i>karena, sebab</i>.</li><li>Pertentangan: <i>tetapi, namun, meskipun, padahal</i>.</li><li>Tujuan: <i>agar, supaya, untuk</i>.</li><li>Syarat: <i>jika, apabila, asalkan</i>.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Sebab → akibat</b></td><td><i>sehingga, oleh karena itu, akibatnya</i>.</td></tr>
+<tr><td><b>Akibat → sebab</b></td><td><i>karena, sebab</i>.</td></tr>
+<tr><td><b>Pertentangan</b></td><td><i>tetapi, namun, meskipun, padahal</i>.</td></tr>
+<tr><td><b>Tujuan</b></td><td><i>agar, supaya, untuk</i>.</td></tr>
+<tr><td><b>Syarat</b></td><td><i>jika, apabila, asalkan</i>.</td></tr></table></div>
 <h3>Strategi soal penyuntingan</h3>
 <ol><li>Baca soal dulu: yang ditanya ejaan, kata, kalimat, atau konjungsi?</li><li>Baca kalimat yang disebut di soal beserta satu kalimat sebelum dan sesudahnya.</li><li>Untuk soal "kalimat yang tidak perlu diperbaiki", cek setiap pilihan sampai tersisa satu yang benar.</li></ol>`,
 contoh: [

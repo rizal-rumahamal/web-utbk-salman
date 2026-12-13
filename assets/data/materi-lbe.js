@@ -6,7 +6,9 @@ topik: [
 
 { id: 'mainidea', judul: 'Main idea, topic, and purpose', ring: 'Ide pokok, topik, judul terbaik, dan tujuan penulis (to inform, to persuade, to explain).',
 html: `<h3>Main idea vs topic</h3>
-<ul><li><b>Topic</b>: apa yang dibahas, biasanya frasa singkat (<i>plastic pollution</i>).</li><li><b>Main idea</b>: apa yang dikatakan tentang topik itu, berupa kalimat (<i>Plastic pollution is harming marine life faster than expected</i>).</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Topic</b></td><td>apa yang dibahas, biasanya frasa singkat (<i>plastic pollution</i>).</td></tr>
+<tr><td><b>Main idea</b></td><td>apa yang dikatakan tentang topik itu, berupa kalimat (<i>Plastic pollution is harming marine life faster than expected</i>).</td></tr></table></div>
 <p>Kalimat topik biasanya di awal paragraf. Bila paragraf dibuka dengan pertanyaan atau anekdot, main idea sering muncul setelah kata <b>however, but, in fact</b>.</p>
 <h3>Author's purpose</h3>
 <table class="t"><tr><th>Purpose</th><th>Ciri</th></tr>
@@ -155,7 +157,9 @@ html: `<h3>Kata sifat nada yang sering muncul</h3>
 <tr><td>supportive, optimistic, enthusiastic, appreciative</td><td>objective, informative, neutral</td><td>critical, skeptical, pessimistic, concerned, disapproving</td></tr></table>
 <p>Cari kata bernilai rasa: <i>unfortunately, remarkably, alarming, promising, questionable</i>. Perhatikan juga kalimat penutup, karena penulis sering menegaskan sikapnya di akhir.</p>
 <h3>Fact vs opinion</h3>
-<ul><li>Fact: dapat diverifikasi (<i>The bridge is 2 km long.</i>)</li><li>Opinion: penilaian (<i>The bridge is the most beautiful in Asia.</i>) dan saran (<i>should, ought to</i>).</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Fact</b></td><td>dapat diverifikasi (<i>The bridge is 2 km long.</i>)</td></tr>
+<tr><td><b>Opinion</b></td><td>penilaian (<i>The bridge is the most beautiful in Asia.</i>) dan saran (<i>should, ought to</i>).</td></tr></table></div>
 <div class="box tip">Sikap "cautiously optimistic" (optimis tetapi hati-hati) sering muncul bila penulis menyebut manfaat lalu mengingatkan risiko.</div>`,
 contoh: [
 { d: 2, q: `Read the text.
@@ -198,7 +202,12 @@ The author is mainly concerned about ...`,
 
 { id: 'organisasi', judul: 'Text organization and comparing texts', ring: 'Struktur teks, fungsi paragraf, hubungan antarteks, dan informasi yang mungkin dibahas berikutnya.',
 html: `<h3>Pola organisasi teks</h3>
-<ul><li><b>Problem–solution</b>: masalah lalu usulan solusi.</li><li><b>Cause–effect</b>: <i>because, as a result, therefore</i>.</li><li><b>Compare–contrast</b>: <i>similarly, whereas, on the other hand</i>.</li><li><b>Chronological</b>: urutan waktu.</li><li><b>Claim–evidence–counterargument</b>: klaim, bukti, lalu pandangan lain.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Problem–solution</b></td><td>masalah lalu usulan solusi.</td></tr>
+<tr><td><b>Cause–effect</b></td><td><i>because, as a result, therefore</i>.</td></tr>
+<tr><td><b>Compare–contrast</b></td><td><i>similarly, whereas, on the other hand</i>.</td></tr>
+<tr><td><b>Chronological</b></td><td>urutan waktu.</td></tr>
+<tr><td><b>Claim–evidence–counterargument</b></td><td>klaim, bukti, lalu pandangan lain.</td></tr></table></div>
 <h3>Soal "What will the next paragraph discuss?"</h3>
 <p>Lihat kalimat <b>terakhir</b>. Biasanya kalimat itu memperkenalkan topik yang akan dibahas berikutnya.</p>
 <h3>Comparing two texts</h3>

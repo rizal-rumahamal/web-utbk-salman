@@ -12,7 +12,10 @@ html: `<h3>Apa itu penalaran induktif?</h3>
 <h4>2. Analogi</h4>
 <p>Menyimpulkan bahwa dua hal yang mirip dalam beberapa aspek juga mirip dalam aspek lain. Analogi kuat bila kemiripannya <b>relevan</b> dengan simpulan.</p>
 <h4>3. Hubungan sebab-akibat (kausal)</h4>
-<ul><li><b>Sebab → akibat</b>: dari peristiwa diperkirakan dampaknya.</li><li><b>Akibat → sebab</b>: dari kejadian dicari penyebab yang paling mungkin.</li><li><b>Akibat → akibat</b>: dua akibat dari sebab yang sama.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Sebab → akibat</b></td><td>dari peristiwa diperkirakan dampaknya.</td></tr>
+<tr><td><b>Akibat → sebab</b></td><td>dari kejadian dicari penyebab yang paling mungkin.</td></tr>
+<tr><td><b>Akibat → akibat</b></td><td>dua akibat dari sebab yang sama.</td></tr></table></div>
 <div class="box warn"><b>Jebakan korelasi:</b> dua hal yang terjadi bersamaan belum tentu sebab-akibat. Penjualan es krim dan kasus tenggelam sama-sama naik saat musim panas; penyebabnya cuaca, bukan es krim.</div>
 <h3>Kualitas simpulan dalam soal UTBK</h3>
 <div class="tw"><table class="t"><tr><th>Pilihan</th><th>Artinya</th></tr>
@@ -68,7 +71,10 @@ html: `<h3>Struktur argumen</h3>
 <p>Negasikan pilihan jawaban. Jika setelah dinegasikan argumen <b>runtuh</b>, itulah asumsinya.</p>
 <div class="box">Argumen: "Jalan tol baru akan mengurangi kemacetan di kota, karena banyak kendaraan bisa melewati tol." Asumsi: <i>pengendara memang mau memakai jalan tol</i>. Negasinya ("pengendara tidak mau memakai tol") membuat argumen runtuh.</div>
 <h4>Ciri pilihan yang menjebak</h4>
-<ul><li>Topiknya sama, tetapi tidak menyentuh <b>hubungan</b> premis–simpulan.</li><li>Terlalu ekstrem untuk sebuah asumsi ("satu-satunya", "semua").</li><li>Mengulang premis, padahal yang ditanya informasi baru.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Jebakan</th><th>Ciri</th></tr>
+<tr><td><b>Tidak relevan</b></td><td>topiknya sama, tetapi tidak menyentuh <b>hubungan</b> premis–simpulan</td></tr>
+<tr><td><b>Terlalu ekstrem</b></td><td>memakai "satu-satunya", "semua"</td></tr>
+<tr><td><b>Mengulang premis</b></td><td>padahal yang ditanya informasi baru</td></tr></table></div>
 <div class="box tip">Soal "pernyataan nomor berapa yang memperlemah" (format (1)–(5)): nilai tiap nomor satu per satu dengan tanda +, −, atau 0 sebelum melihat pilihan.</div>`,
 contoh: [
 { d: 2, q: `Kepala dinas menyatakan bahwa program sarapan gratis di sekolah dasar meningkatkan konsentrasi siswa, karena setelah program berjalan nilai rata-rata ujian harian naik.
@@ -115,7 +121,12 @@ html: `<h3>Pernyataan majemuk</h3>
 <tr><td>Implikasi (jika…maka)</td><td>$p \\Rightarrow q$</td><td>salah hanya jika $p$ benar dan $q$ salah</td></tr>
 <tr><td>Biimplikasi (jika dan hanya jika)</td><td>$p \\Leftrightarrow q$</td><td>nilai $p$ dan $q$ sama</td></tr></table></div>
 <h3>Ekuivalensi penting</h3>
-<ul><li>$p \\Rightarrow q \\equiv \\sim q \\Rightarrow \\sim p$ (kontraposisi)</li><li>$p \\Rightarrow q \\equiv \\sim p \\vee q$</li><li>$\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$ dan $\\sim(p \\vee q) \\equiv \\sim p \\wedge \\sim q$ (De Morgan)</li><li>$\\sim(p \\Rightarrow q) \\equiv p \\wedge \\sim q$</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Ekuivalensi</th><th>Nama</th></tr>
+<tr><td><b>$p \\Rightarrow q \\equiv \\sim q \\Rightarrow \\sim p$</b></td><td>Kontraposisi</td></tr>
+<tr><td><b>$p \\Rightarrow q \\equiv \\sim p \\vee q$</b></td><td>Implikasi ke disjungsi</td></tr>
+<tr><td><b>$\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$</b></td><td>De Morgan</td></tr>
+<tr><td><b>$\\sim(p \\vee q) \\equiv \\sim p \\wedge \\sim q$</b></td><td>De Morgan</td></tr>
+<tr><td><b>$\\sim(p \\Rightarrow q) \\equiv p \\wedge \\sim q$</b></td><td>Ingkaran implikasi</td></tr></table></div>
 <div class="box warn">Konvers ($q \\Rightarrow p$) dan invers ($\\sim p \\Rightarrow \\sim q$) <b>tidak</b> setara dengan implikasi awal. Ini jebakan paling sering.</div>
 <h3>Pola penarikan simpulan</h3>
 <div class="tw"><table class="t"><tr><th>Nama</th><th>Premis</th><th>Simpulan</th></tr>
@@ -172,7 +183,12 @@ html: `<h3>Empat bentuk pernyataan kategoris</h3>
 <tr><td>Sebagian A adalah B</td><td>Sebagian siswa ikut lomba</td><td>Tidak ada A yang B</td></tr>
 <tr><td>Sebagian A bukan B</td><td>Sebagian siswa tidak ikut lomba</td><td>Semua A adalah B</td></tr></table></div>
 <h3>Aturan silogisme</h3>
-<ul><li>Semua A adalah B + semua B adalah C → <b>semua A adalah C</b>.</li><li>Semua A adalah B + sebagian C adalah A → <b>sebagian C adalah B</b>.</li><li>Semua A adalah B + tidak ada B yang C → <b>tidak ada A yang C</b>.</li><li>Dua premis "sebagian" → <b>tidak ada simpulan pasti</b>.</li><li>Premis negatif menghasilkan simpulan negatif.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Premis</th><th>Simpulan</th></tr>
+<tr><td><b>Semua A adalah B + semua B adalah C</b></td><td>semua A adalah C</td></tr>
+<tr><td><b>Semua A adalah B + sebagian C adalah A</b></td><td>sebagian C adalah B</td></tr>
+<tr><td><b>Semua A adalah B + tidak ada B yang C</b></td><td>tidak ada A yang C</td></tr>
+<tr><td><b>Dua premis "sebagian"</b></td><td>tidak ada simpulan pasti</td></tr>
+<tr><td><b>Ada premis negatif</b></td><td>simpulan juga negatif</td></tr></table></div>
 <div class="box warn"><b>Jebakan konversi:</b> "Semua A adalah B" tidak berarti "semua B adalah A". Contoh: semua dokter lulusan kedokteran, tetapi tidak semua lulusan kedokteran menjadi dokter praktik.</div>
 <h4>Pakai diagram Venn</h4>
 <p>Gambar lingkaran untuk setiap kelompok. Simpulan yang <b>pasti</b> benar harus berlaku di <b>semua</b> kemungkinan gambar. Jika ada satu gambar yang membuatnya salah, simpulan itu hanya "mungkin".</p>`,
@@ -219,7 +235,10 @@ html: `<h3>Ciri soal analitis</h3>
 <ol><li>Buat <b>kerangka</b>: kotak bernomor (posisi 1–5), tabel jadwal, atau lingkaran untuk duduk melingkar.</li><li>Isi dulu aturan yang <b>pasti</b> (misalnya "C di tengah").</li><li>Lanjutkan aturan <b>berpasangan</b> ("B tepat di kiri C", "G tiga kursi di kanan J"). Tuliskan semua kemungkinannya.</li><li>Pakai aturan <b>larangan</b> ("A tidak di ujung") untuk mencoret kemungkinan.</li><li>Aturan bersyarat ("jika X, maka Y") dipakai setelah kemungkinan menyempit.</li></ol>
 <div class="box tip">Jika masih ada lebih dari satu susunan, periksa pertanyaannya: kadang yang ditanya adalah hal yang <b>sama di semua kemungkinan</b> atau yang <b>tidak mungkin</b>.</div>
 <h4>Kata kunci</h4>
-<ul><li><b>Tepat di sebelah kiri</b>: bersebelahan langsung. <b>Di sebelah kiri</b>: boleh berjarak.</li><li><b>Duduk melingkar</b>: tidak ada ujung; kiri/kanan tergantung arah hadap (biasanya menghadap ke pusat).</li><li><b>Di antara</b>: posisinya di antara dua orang, tetapi tidak selalu bersebelahan.</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Tepat di sebelah kiri</b></td><td>bersebelahan langsung. <b>Di sebelah kiri</b>: boleh berjarak.</td></tr>
+<tr><td><b>Duduk melingkar</b></td><td>tidak ada ujung; kiri/kanan tergantung arah hadap (biasanya menghadap ke pusat).</td></tr>
+<tr><td><b>Di antara</b></td><td>posisinya di antara dua orang, tetapi tidak selalu bersebelahan.</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Enam siswa (P, Q, R, S, T, U) presentasi berurutan dari ke-1 sampai ke-6 dengan aturan:
 • Q presentasi tepat setelah P.
@@ -294,7 +313,10 @@ html: `<h3>Pola bilangan</h3>
 <ol><li><b>Selisih</b> antarsuku (tingkat 1, lalu tingkat 2 bila perlu).</li><li><b>Rasio</b> (dikali/dibagi).</li><li><b>Pola selang-seling</b>: suku ganjil dan genap membentuk barisan sendiri.</li><li><b>Pola berulang</b> pada selisih, misalnya +5, −3, +5, −3.</li><li>Kombinasi: ×2 lalu +1, kuadrat, bilangan prima.</li></ol>
 <div class="box">Contoh: 2, 3, 6, 11, 18, … selisih 1, 3, 5, 7 (ganjil) → suku berikut 18 + 9 = 27.</div>
 <h3>Data tabel &amp; grafik</h3>
-<ul><li><b>Persentase perubahan</b> = $\\dfrac{\\text{baru}-\\text{lama}}{\\text{lama}}\\times100\\%$.</li><li><b>Proporsi</b> = bagian ÷ total. Hati-hati: kenaikan terbesar dalam angka belum tentu kenaikan terbesar dalam persen.</li><li>Persentase keuntungan dihitung dari <b>modal/biaya</b>, bukan dari pendapatan.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / catatan</th></tr>
+<tr><td><b>Persentase perubahan</b></td><td>$\\dfrac{\\text{baru}-\\text{lama}}{\\text{lama}}\\times100\\%$</td></tr>
+<tr><td><b>Proporsi</b></td><td>bagian ÷ total. Kenaikan terbesar dalam angka belum tentu terbesar dalam persen.</td></tr>
+<tr><td><b>Persentase keuntungan</b></td><td>dihitung dari <b>modal/biaya</b>, bukan dari pendapatan</td></tr></table></div>
 <h3>Rata-rata tertimbang</h3>
 <p>Nilai akhir = $\\dfrac{w_1x_1+w_2x_2}{w_1+w_2}$. Untuk membandingkan peringkat, cukup hitung $w_1x_1+w_2x_2$ (penyebut sama).</p>
 <div class="box tip">Hemat waktu: bandingkan dulu dengan estimasi kasar. Hitung tepat hanya bila dua pilihan berdekatan.</div>`,

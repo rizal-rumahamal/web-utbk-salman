@@ -6,7 +6,14 @@ topik: [
 
 { id: 'aritsos', judul: 'Aritmetika sosial', ring: 'Untung-rugi, diskon bertingkat, bunga tunggal, pajak, dan perbandingan promo.',
 html: `<h3>Rumus inti</h3>
-<ul><li>Untung $=$ jual $-$ beli; persentase untung $=\\dfrac{\\text{untung}}{\\text{harga beli}}\\times100\\%$.</li><li>Harga beli dari persentase: jual $=(100\\%+u\\%)\\times$ beli, sehingga beli $=\\dfrac{\\text{jual}}{1+u}$.</li><li>Diskon bertingkat $a\\%$ lalu $b\\%$: harga akhir $=(1-a)(1-b)\\times$ harga. <b>Tidak sama</b> dengan diskon $(a+b)\\%$.</li><li>Bunga tunggal: $B=M\\times p\\times t$ ($t$ dalam tahun; 8 bulan $=\\frac8{12}$ tahun).</li><li>Pajak (PPN 11%): harga bayar $=1{,}11\\times$ harga sebelum pajak.</li><li>Bruto $=$ neto $+$ tara.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / keterangan</th></tr>
+<tr><td><b>Untung</b></td><td>$=$ jual $-$ beli</td></tr>
+<tr><td><b>Persentase untung</b></td><td>$\\dfrac{\\text{untung}}{\\text{harga beli}}\\times100\\%$</td></tr>
+<tr><td><b>Harga beli dari persentase</b></td><td>jual $=(100\\%+u\\%)\\times$ beli, sehingga beli $=\\dfrac{\\text{jual}}{1+u}$</td></tr>
+<tr><td><b>Diskon bertingkat</b></td><td>harga akhir $=(1-a)(1-b)\\times$ harga, <b>tidak sama</b> dengan diskon $(a+b)\\%$</td></tr>
+<tr><td><b>Bunga tunggal</b></td><td>$B=M\\times p\\times t$ ($t$ dalam tahun; 8 bulan $=\\frac8{12}$ tahun)</td></tr>
+<tr><td><b>Pajak (PPN 11%)</b></td><td>harga bayar $=1{,}11\\times$ harga sebelum pajak</td></tr>
+<tr><td><b>Bruto</b></td><td>$=$ neto $+$ tara</td></tr></table></div>
 <div class="box tip">Membandingkan promo: hitung <b>harga per unit</b> atau total biaya untuk jumlah barang yang benar-benar dibutuhkan.</div>`,
 contoh: [
 { d: 2, q: `Sebuah toko memberi diskon 20%, lalu diskon tambahan 10% dari harga setelah diskon pertama. Diskon tersebut setara dengan diskon tunggal sebesar ...`,
@@ -37,9 +44,17 @@ latihan: [
 
 { id: 'perbandingan', judul: 'Perbandingan, skala, kecepatan, dan debit', ring: 'Perbandingan senilai dan berbalik nilai, skala peta, jarak-waktu-kecepatan, dan pekerjaan bersama.',
 html: `<h3>Perbandingan</h3>
-<ul><li><b>Senilai</b>: satu naik, yang lain naik (banyak barang dan harga).</li><li><b>Berbalik nilai</b>: satu naik, yang lain turun (banyak pekerja dan waktu). Gunakan <b>pekerja × hari</b> sebagai besaran tetap.</li><li>Skala $=\\dfrac{\\text{jarak peta}}{\\text{jarak sebenarnya}}$ (satuan disamakan; 1 km $=100.000$ cm).</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Jenis</th><th>Ciri / rumus</th></tr>
+<tr><td><b>Senilai</b></td><td>satu naik, yang lain naik (banyak barang dan harga)</td></tr>
+<tr><td><b>Berbalik nilai</b></td><td>satu naik, yang lain turun (pekerja dan waktu). Gunakan <b>pekerja × hari</b> sebagai besaran tetap.</td></tr>
+<tr><td><b>Skala</b></td><td>$\\dfrac{\\text{jarak peta}}{\\text{jarak sebenarnya}}$ (satuan disamakan; 1 km $=100.000$ cm)</td></tr></table></div>
 <h3>Kecepatan</h3>
-<ul><li>$s=v\\cdot t$. Kecepatan rata-rata $=\\dfrac{\\text{jarak total}}{\\text{waktu total}}$, <b>bukan</b> rata-rata dua kecepatan.</li><li>Pergi–pulang jarak sama: $\\bar v=\\dfrac{2v_1v_2}{v_1+v_2}$.</li><li>Menyusul: waktu $=\\dfrac{\\text{jarak awal}}{v_2-v_1}$. Berpapasan: $\\dfrac{\\text{jarak}}{v_1+v_2}$.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Situasi</th><th>Rumus</th></tr>
+<tr><td><b>Jarak</b></td><td>$s=v\\cdot t$</td></tr>
+<tr><td><b>Kecepatan rata-rata</b></td><td>$\\dfrac{\\text{jarak total}}{\\text{waktu total}}$, <b>bukan</b> rata-rata dua kecepatan</td></tr>
+<tr><td><b>Pergi–pulang jarak sama</b></td><td>$\\bar v=\\dfrac{2v_1v_2}{v_1+v_2}$</td></tr>
+<tr><td><b>Menyusul</b></td><td>waktu $=\\dfrac{\\text{jarak awal}}{v_2-v_1}$</td></tr>
+<tr><td><b>Berpapasan</b></td><td>waktu $=\\dfrac{\\text{jarak}}{v_1+v_2}$</td></tr></table></div>
 <h3>Pekerjaan bersama / debit</h3>
 <p>Jika A selesai dalam $a$ jam dan B dalam $b$ jam, bersama-sama: $\\dfrac1a+\\dfrac1b=\\dfrac1t$.</p>`,
 contoh: [
@@ -72,7 +87,10 @@ latihan: [
 html: `<h3>Langkah pemodelan</h3>
 <ol><li>Tentukan <b>variabel</b> untuk besaran yang belum diketahui.</li><li>Terjemahkan setiap kalimat menjadi persamaan atau pertidaksamaan.</li><li>Selesaikan, lalu <b>cek</b> apakah jawaban masuk akal (bilangan bulat, positif, dsb.).</li></ol>
 <h3>Model yang sering muncul</h3>
-<ul><li><b>Tarif linear</b>: biaya $=$ biaya tetap $+$ tarif $\\times$ jumlah (taksi, listrik, paket data).</li><li><b>Titik impas (BEP)</b>: pendapatan $=$ biaya. Dengan biaya tetap $F$, biaya per unit $c$, harga jual $p$: $x_{BEP}=\\dfrac F{p-c}$.</li><li><b>Campuran/tiket</b>: dua jenis barang dengan total jumlah dan total harga, yaitu SPLDV.</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Tarif linear</b></td><td>biaya $=$ biaya tetap $+$ tarif $\\times$ jumlah (taksi, listrik, paket data).</td></tr>
+<tr><td><b>Titik impas (BEP)</b></td><td>pendapatan $=$ biaya. Dengan biaya tetap $F$, biaya per unit $c$, harga jual $p$: $x_{BEP}=\\dfrac F{p-c}$.</td></tr>
+<tr><td><b>Campuran/tiket</b></td><td>dua jenis barang dengan total jumlah dan total harga, yaitu SPLDV.</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Tarif taksi terdiri atas biaya buka pintu Rp7.000 dan Rp4.000 per km. Seorang penumpang membayar Rp55.000. Jarak yang ditempuh adalah ...`,
   o: ['10 km', '11 km', '12 km', '13 km', '14 km'], a: 2,
@@ -108,7 +126,10 @@ html: `<h3>Rumus yang paling sering dipakai</h3>
 <tr><td>Cincin (jalan di sekeliling taman)</td><td>$L=\\pi(R^2-r^2)$</td></tr>
 <tr><td>Balok</td><td>$V=p\\ell t$</td></tr>
 <tr><td>Tabung</td><td>$V=\\pi r^2t$</td></tr></table>
-<ul><li>1 m³ $=1.000$ liter; 1 dm³ $=1$ liter.</li><li><b>Kesebangunan</b>: benda dan bayangannya pada waktu yang sama sebanding: $\\dfrac{t_1}{b_1}=\\dfrac{t_2}{b_2}$.</li><li><b>Tiang pagar</b> pada keliling tertutup: banyak tiang $=\\dfrac{\\text{keliling}}{\\text{jarak}}$. Pada garis lurus terbuka: $+1$.</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / keterangan</th></tr>
+<tr><td><b>Konversi volume</b></td><td>1 m³ $=1.000$ liter; 1 dm³ $=1$ liter</td></tr>
+<tr><td><b>Kesebangunan (bayangan)</b></td><td>$\\dfrac{t_1}{b_1}=\\dfrac{t_2}{b_2}$ pada waktu yang sama</td></tr>
+<tr><td><b>Tiang pagar</b></td><td>keliling tertutup: $\\dfrac{\\text{keliling}}{\\text{jarak}}$; garis lurus terbuka: $+1$</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Kolam renang berbentuk balok berukuran 10 m × 5 m dengan kedalaman 1,5 m. Kolam diisi air hingga 80% dari volumenya. Volume air di kolam adalah ...`,
   o: ['6.000 liter', '60.000 liter', '75.000 liter', '600.000 liter', '750.000 liter'], a: 1,
@@ -137,11 +158,17 @@ latihan: [
 
 { id: 'datapeluang', judul: 'Data, statistika, dan peluang dalam konteks', ring: 'Membaca tabel frekuensi, rata-rata target, diagram, diagram Venn, dan peluang kejadian.',
 html: `<h3>Statistika terapan</h3>
-<ul><li>Rata-rata dari tabel frekuensi: $\\bar x=\\dfrac{\\sum f_ix_i}{\\sum f_i}$.</li><li>Nilai yang dibutuhkan untuk mencapai target rata-rata: (target $\\times$ jumlah data baru) $-$ jumlah lama.</li><li>Diagram lingkaran: bagian $=\\dfrac{\\text{sudut}}{360^\\circ}$ atau persentase $\\times$ total.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / cara</th></tr>
+<tr><td><b>Rata-rata tabel frekuensi</b></td><td>$\\bar x=\\dfrac{\\sum f_ix_i}{\\sum f_i}$</td></tr>
+<tr><td><b>Nilai untuk target rata-rata</b></td><td>(target $\\times$ jumlah data baru) $-$ jumlah lama</td></tr>
+<tr><td><b>Diagram lingkaran</b></td><td>bagian $=\\dfrac{\\text{sudut}}{360^\\circ}$ atau persentase $\\times$ total</td></tr></table></div>
 <h3>Diagram Venn</h3>
 <p>$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$. "Hanya A" $=n(A)-n(A\\cap B)$.</p>
 <h3>Peluang</h3>
-<ul><li>Dua kejadian <b>saling bebas</b>: $P(A\\cap B)=P(A)P(B)$.</li><li>Paling sedikit satu terjadi: $1-P(\\text{tidak ada yang terjadi})$.</li><li>Pengambilan dengan pengembalian: peluang tiap pengambilan tetap.</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Rumus / cara</th></tr>
+<tr><td><b>Saling bebas</b></td><td>$P(A\\cap B)=P(A)P(B)$</td></tr>
+<tr><td><b>Paling sedikit satu</b></td><td>$1-P(\\text{tidak ada yang terjadi})$</td></tr>
+<tr><td><b>Dengan pengembalian</b></td><td>peluang tiap pengambilan tetap</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Nilai ulangan 20 siswa:
 | Nilai | 60 | 70 | 80 | 90 |
@@ -175,9 +202,14 @@ latihan: [
 
 { id: 'pola', judul: 'Pola, KPK, dan FPB dalam konteks', ring: 'Pola gambar/bilangan, jadwal berulang, pembagian merata, dan siklus angka satuan.',
 html: `<h3>KPK dan FPB</h3>
-<ul><li><b>KPK</b>: kejadian berulang yang bertemu lagi (lampu berkedip, jadwal bus, ronda).</li><li><b>FPB</b>: membagi beberapa jenis barang <b>sama rata</b> ke sebanyak mungkin kelompok.</li></ul>
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>KPK</b></td><td>kejadian berulang yang bertemu lagi (lampu berkedip, jadwal bus, ronda).</td></tr>
+<tr><td><b>FPB</b></td><td>membagi beberapa jenis barang <b>sama rata</b> ke sebanyak mungkin kelompok.</td></tr></table></div>
 <h3>Pola</h3>
-<ul><li>Pola gambar: hitung tiga suku pertama, cari selisihnya. Selisih tetap berarti $U_n=an+b$.</li><li>Hari dan jam: gunakan sisa pembagian (100 hari lagi $\\to100:7$ sisa 2).</li><li>Angka satuan pangkat: berulang dengan siklus (7: 7, 9, 3, 1; panjang siklus 4).</li></ul>`,
+<div class="tw"><table class="t kv"><tr><th>Konsep</th><th>Penjelasan</th></tr>
+<tr><td><b>Pola gambar</b></td><td>hitung tiga suku pertama, cari selisihnya. Selisih tetap berarti $U_n=an+b$.</td></tr>
+<tr><td><b>Hari dan jam</b></td><td>gunakan sisa pembagian (100 hari lagi $\\to100:7$ sisa 2).</td></tr>
+<tr><td><b>Angka satuan pangkat</b></td><td>berulang dengan siklus (7: 7, 9, 3, 1; panjang siklus 4).</td></tr></table></div>`,
 contoh: [
 { d: 2, q: `Lampu A berkedip setiap 6 detik, lampu B setiap 8 detik, dan lampu C setiap 10 detik. Ketiganya berkedip bersamaan pukul 08.00.00. Mereka akan berkedip bersamaan lagi pukul ...`,
   o: ['08.00.48', '08.01.00', '08.01.20', '08.02.00', '08.04.00'], a: 3,
