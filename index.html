@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a3d62">
+<meta name="description" content="Learning Camp Salman: belajar UTBK SNBT per subtes, latihan soal HOTS, Try Out dengan pilihan prodi dan passing grade, serta psikotes minat bakat.">
+<title>Learning Camp Salman · Belajar UTBK SNBT</title>
+<link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="noside">
+<div class="banner hide" id="demoBanner">Mode demo: belum terhubung ke server, jadi riwayat dan hasil disimpan di perangkat ini saja.</div>
+
+<header class="top" id="topbar"><div class="in">
+  <button type="button" class="menubtn" id="menuBtn" aria-label="Buka menu" aria-controls="sidebar" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#beranda"><img src="assets/brand/logo.svg" alt=""><span>Learning Camp Salman<small>UTBK SNBT</small></span></a>
+  <span class="who" id="who"></span>
+</div></header>
+
+<aside class="sbar" id="sidebar" aria-label="Menu utama">
+  <a class="brand" href="#beranda"><img src="assets/brand/logo.svg" alt=""><span>Learning Camp Salman<small>UTBK SNBT 2027</small></span></a>
+  <div class="me"><span class="av" id="meAv">?</span><span><b id="meName"></b><small id="meRole"></small></span></div>
+  <nav class="snav" id="nav">
+    <p class="grp">Belajar</p>
+    <a href="#beranda" data-r="beranda"><svg class="ico" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></a>
+    <a href="#materi" data-r="materi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></svg><span>Materi &amp; latihan</span></a>
+    <div class="sub" id="navSub"></div>
+    <p class="grp">Try Out</p>
+    <a href="#tryout" data-r="tryout"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Try Out UTBK</span></a>
+    <a href="#passing-grade" data-r="passing-grade"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Passing grade</span></a>
+    <p class="grp">Diri</p>
+    <a href="#psikotes" data-r="psikotes"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg><span>Psikotes minat bakat</span></a>
+    <a href="#riwayat" data-r="riwayat"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg><span>Riwayat</span></a>
+    <a href="#akun" data-r="akun"><svg class="ico" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>Akun saya</span></a>
+  </nav>
+  <button type="button" class="sout" id="sideOut"><svg class="ico" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg><span>Keluar</span></button>
+</aside>
+<div class="scrim hide" id="scrim"></div>
+
+<main id="app" class="wrap"></main>
+
+<div class="dlg hide" id="dlg" role="alertdialog" aria-modal="true" aria-labelledby="dlgT"><div class="card"><h3 id="dlgT"></h3><p id="dlgP"></p><div class="row"><span class="sp"></span><button class="btn" id="dlgNo">Kembali</button><button class="btn pri" id="dlgYes">Ya</button></div></div></div>
+
+<script src="assets/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="assets/data/subtes.js"></script>
+<script src="assets/data/materi-pu.js"></script>
+<script src="assets/data/materi-ppu.js"></script>
+<script src="assets/data/materi-pbm.js"></script>
+<script src="assets/data/materi-pk.js"></script>
+<script src="assets/data/materi-lbi.js"></script>
+<script src="assets/data/materi-lbe.js"></script>
+<script src="assets/data/materi-pm.js"></script>
+<script src="assets/data/psikotes.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/quiz.js"></script>
+<script src="assets/materi.js"></script>
+<script src="assets/pg.js"></script>
+<script src="assets/exam.js"></script>
+<script src="assets/psikotes.js"></script>
+<script src="assets/pages.js"></script>
+</body>
+</html>
