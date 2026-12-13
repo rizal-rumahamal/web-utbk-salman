@@ -19,15 +19,37 @@ function evRow(e, nextEv) {
     <div class="tl-keg"><b>${nama}</b>${e.ket ? `<small>${esc(e.ket)}</small>` : ''}${tag}</div><div class="tl-jen">${chip(e.jenis)}</div></div>`;
 }
 
+const ST = { lewat: ['Selesai', 'done'], kini: ['Sedang berlangsung', 'now'], akan: ['Belum', 'todo'] };
+const CEK = '<svg viewBox="0 0 24 24" class="ico"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+/* satu titik agenda di jalan */
+function titik(e, no, nx) {
+  const st = status(e), [lab, cls] = ST[st], isNext = e === nx && st === 'akan';
+  const nama = e.link ? `<a href="${e.link}">${esc(e.nama)}</a>` : esc(e.nama);
+  return `<div class="ms ${cls}${isNext ? ' next' : ''}"><span class="dot">${st === 'lewat' ? CEK : no}</span>
+    <div class="lbl"><span class="tg">${esc(e.tgl)}</span><b>${nama}</b>${e.ket ? `<small>${esc(e.ket)}</small>` : ''}
+    <span class="meta">${e.jam ? `<i>${esc(e.jam)}</i>` : ''}${chip(e.jenis)}</span>
+    <span class="st">${isNext ? 'Berikutnya' : lab}</span></div></div>`;
+}
+/* jalan berkelok: baris berselang arah, belokan di ujung baris */
+function jalan(ev, nx, start, per = 4) {
+  const rows = []; for (let i = 0; i < ev.length; i += per) rows.push(ev.slice(i, i + per));
+  const desk = `<div class="road" style="--per:${per}">${rows.map((r, i) => `<div class="rrow ${i % 2 ? 'rev' : ''}">
+    <span class="band"></span>${i < rows.length - 1 ? `<span class="turn ${i % 2 ? 'l' : 'r'}"></span>` : ''}
+    ${r.map((e, j) => titik(e, start + i * per + j, nx)).join('')}</div>`).join('')}</div>`;
+  const hp = `<div class="vroad">${ev.map((e, j) => titik(e, start + j, nx)).join('')}</div>`;
+  return desk + hp;
+}
 function timeline() {
-  const T = TIMELINE, nx = semuaEv().find(e => status(e) !== 'lewat');
+  const T = TIMELINE, all = semuaEv(), nx = all.find(e => status(e) !== 'lewat');
+  const sel = all.filter(e => status(e) === 'lewat').length;
+  let no = 1;
   page(`<section class="tl-hero"><span class="tl-kick">Timeline program</span><h1>${esc(T.judul)}</h1><p>${esc(T.ring)}</p>
-    <div class="row">${T.chip.map(c => `<span class="tl-pill">${esc(c)}</span>`).join('')}</div></section>
+    <div class="row">${T.chip.map(c => `<span class="tl-pill">${esc(c)}</span>`).join('')}</div>
+    <div class="tl-prog"><div class="bar"><i style="width:${Math.round(sel / all.length * 100)}%"></i></div><span><b>${sel}</b> dari ${all.length} agenda sudah dilalui</span></div></section>
   ${nx ? `<section class="tl-now"><span>${status(nx) === 'kini' ? 'Sedang berlangsung' : 'Agenda berikutnya'}</span><b>${esc(nx.nama)}</b><small>${esc(nx.tgl)} · ${esc(nx.jam || '')}</small>${nx.link ? `<a class="btn pri" href="${nx.link}">Buka</a>` : ''}</section>` : ''}
-  <div class="tl-leg">${Object.keys(JENIS).map(chip).join('')}</div>
-  ${T.fase.map(f => `<section class="tl-fase"><div class="tl-fh"><span class="tl-no">${f.no}</span><div><h2>${esc(f.judul)}</h2><p>${esc(f.sub)}</p></div></div>
-    <div class="tl-tab"><div class="tl-row tl-head"><div>Tanggal</div><div>Jam (WIB)</div><div>Kegiatan</div><div>Jenis</div></div>${f.ev.map(e => evRow(e, nx)).join('')}</div>
-    <div class="tl-note">${f.catatan}</div></section>`).join('')}`);
+  <div class="tl-leg"><span class="lg done"><i></i>Sudah</span><span class="lg now"><i></i>Sedang berlangsung</span><span class="lg todo"><i></i>Belum</span><span class="sp"></span>${Object.keys(JENIS).map(chip).join('')}</div>
+  ${T.fase.map(f => { const h = `<section class="tl-fase"><div class="tl-fh"><span class="tl-no">${f.no}</span><div><h2>${esc(f.judul)}</h2><p>${esc(f.sub)}</p></div></div>
+    ${jalan(f.ev, nx, no)}<div class="tl-note">${f.catatan}</div></section>`; no += f.ev.length; return h; }).join('')}`);
 }
 
 /* ---------- Pembelajaran ---------- */
