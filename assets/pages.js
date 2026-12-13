@@ -10,7 +10,7 @@ function countdown() {
 ROUTES.masuk = () => {
   if (S.user) { location.hash = 'beranda'; return; }
   const app = page(`<div class="auth">
-  <section class="hero"><img src="assets/brand/logo.svg" alt="" width="64" height="64" style="margin-bottom:16px">${countdown()}<h1>Learning Camp Salman</h1><p>Belajar UTBK SNBT dari materi sampai Try Out. Tujuh subtes lengkap dengan contoh dan latihan soal HOTS, 5 paket Try Out dengan cek passing grade 3 prodi pilihan, serta psikotes minat bakat untuk rekomendasi jurusan.</p></section>
+  <section class="hero"><img src="assets/brand/rumah-amal-salman.svg" alt="Rumah Amal Salman" style="height:46px;width:auto;margin-bottom:14px;display:block">${countdown()}<h1>Learning Camp Salman</h1><p>Belajar UTBK SNBT dari materi sampai Try Out. Tujuh subtes lengkap dengan contoh dan latihan soal HOTS, 5 paket Try Out dengan cek passing grade 3 prodi pilihan, serta psikotes minat bakat untuk rekomendasi jurusan.</p></section>
   <section class="card">${ONLINE ? `
     <div class="atabs"><button data-t="in" class="on">Masuk</button><button data-t="up">Daftar</button></div>
     <p class="msg hide" id="aMsg" style="margin-bottom:12px"></p>

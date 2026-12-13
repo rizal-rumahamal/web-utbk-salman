@@ -62,7 +62,7 @@ async function cetak(judul, potong, file) {
   try {
     await APP.load('assets/vendor/html2pdf.bundle.min.js');
     if (document.fonts) await document.fonts.ready;
-    const head = `<header class="phd"><img src="assets/brand/logo.svg" alt=""><div><b>Learning Camp Salman</b><small>Persiapan UTBK SNBT</small></div></header>${judul}`;
+    const head = `<header class="phd"><img src="assets/brand/rumah-amal-salman.svg" alt=""><div><b>Learning Camp</b><small>Persiapan UTBK SNBT 2027</small></div></header>${judul}`;
     const parts = potong.filter(x => x != null); parts[0] = head + (parts[0] || '');
     // ukur tinggi tiap potongan agar skala kanvas aman untuk HP (batas luas kanvas)
     const probe = document.createElement('div'); probe.style.cssText = `position:fixed;left:-9999px;top:0;width:${PW}px`; document.body.appendChild(probe);

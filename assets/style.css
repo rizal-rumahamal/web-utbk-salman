@@ -431,3 +431,157 @@ table.ntab th,table.ntab td,table.t th,table.t td{padding:6px 10px}
 .subs.big{margin:-8px 0 16px}
 .subs.big i{font-size:13px;padding:4px 11px}
 .sec-h{font-size:20px;color:var(--deep);margin:24px 0 12px}
+
+/* =====================================================================
+   TEMA v2 — lebih tenang dan ringkas, mengikuti identitas Rumah Amal Salman
+   (biru laut + toska + kuning tetes air, latar netral, tanpa gradasi berlebihan)
+   ===================================================================== */
+:root{--bg:#f4f6f8;--paper:#fff;--ink:#1d2b39;--mute:#62758a;--acc:#0b6fb3;--acc2:#07b0c8;--deep:#0b3a5b;--deeper:#082b44;--foam:#eaf3fa;--line:#e0e7ee;--flag:#fcb82e;--shadow:0 1px 2px rgb(16 40 64/.05);--r:10px}
+body{font:14px/1.55 "Nunito Sans",system-ui,sans-serif;letter-spacing:.005em}
+h1,h2,h3,h4,.brand,.btn,.tabs button,.tag,.jchip{font-family:"Nunito",system-ui,sans-serif}
+h1,h2,h3{letter-spacing:-.01em}
+.wrap{max-width:1120px;padding:clamp(14px,2.6vw,30px) max(3.5vw,14px) 60px}
+.small{font-size:13px}
+
+/* tombol, form, kartu */
+.btn{min-height:36px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);font-size:14px;font-weight:700;box-shadow:var(--shadow)}
+.btn:hover{border-color:#b9c8d6;background:#fafcfd}
+.btn.pri{background:var(--acc);border-color:var(--acc)}
+.btn.pri:hover{background:#095e98;border-color:#095e98}
+.btn.sm{min-height:30px;padding:3px 10px;font-size:13px;border-radius:7px}
+label.f{font-size:13.5px;gap:5px}
+.i{min-height:38px;padding:7px 12px;border-radius:8px;border:1px solid #cfd9e3;font-size:14px}
+.i:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgb(11 111 179/.12)}
+.msg{font-size:13.5px;border-radius:8px;padding:10px 12px}
+.card{border-radius:var(--r);padding:clamp(14px,2.2vw,20px)}
+.tag{font-size:11px;padding:2px 8px;border-radius:5px;font-weight:700}
+.banner{background:#fff8e8;color:#7a5600;font-size:12.5px;font-weight:600;padding:5px max(3vw,14px);border-bottom:1px solid #f6e3b4}
+.toast{background:var(--ink);border-radius:8px;padding:9px 14px;font-size:13.5px}
+
+/* header HP & sidebar terang */
+.top{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.top .in{min-height:50px;padding:6px max(3.5vw,12px)}
+.menubtn{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);color:var(--ink)}
+.top .who{color:var(--mute)}
+.brand{color:var(--deep);gap:10px}
+.brand .ras{width:auto;height:30px}
+.brand .lc{display:block;border-left:1px solid var(--line);padding-left:10px;font-size:13px;font-weight:800;color:var(--deep);line-height:1.15}
+.brand .lc small{display:block;font-size:10px;font-weight:700;color:var(--acc2);letter-spacing:.06em;text-transform:uppercase}
+.sbar{width:232px;background:#fff;color:var(--ink);border-right:1px solid var(--line);padding:16px 12px 12px}
+.sbar.open{box-shadow:0 10px 40px rgb(16 40 64/.18)}
+.sbar>.brand{padding:2px 6px 14px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.sbar>.brand .ras{height:34px}
+.me{background:#f6f8fa;border:1px solid var(--line);border-radius:8px;padding:8px;gap:9px}
+.me .av{width:30px;height:30px;background:var(--acc);font-size:13px}
+.me b{color:var(--ink);font-size:13px;max-width:150px}
+.me small{color:var(--mute);font-size:11.5px}
+.snav .grp{color:#8a9bad;font-size:10.5px;margin:14px 8px 3px}
+.snav a{color:#3c4f62;font-size:13.5px;font-weight:600;min-height:34px;padding:6px 10px;border-radius:7px;gap:10px}
+.snav a .ico{width:17px;height:17px;color:#7a8da0}
+.snav a:hover{background:#f2f6f9;color:var(--ink)}
+.snav a.on{background:var(--foam);color:var(--acc);font-weight:700}
+.snav a.on .ico{color:var(--acc)}
+.snav a.on::before{left:-12px;top:7px;bottom:7px;width:3px;background:var(--acc)}
+.snav .sub{padding:2px 4px 6px 37px;gap:4px}
+.snav .sub a{min-height:24px;padding:1px 8px;font-size:11px;border:1px solid var(--line);border-radius:6px;color:var(--mute)}
+.snav .sub a:hover{border-color:var(--acc);color:var(--acc);background:#fff}
+.snav .sub a.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.sout{color:var(--mute);font-size:13.5px;padding:8px 10px;border-top:1px solid var(--line);border-radius:0;margin-top:auto}
+.sout:hover{color:var(--bad);background:none}
+.scrim{background:rgb(16 40 64/.35)}
+@media(min-width:1024px){body:not(.noside):not(.focus){padding-left:232px}}
+
+/* judul halaman */
+.phead{margin-bottom:16px;gap:12px}
+.phead h1{font-size:clamp(21px,2.4vw,25px);color:var(--deep)}
+.phead p{font-size:14px;margin-top:4px}
+.crumb{font-size:12.5px;margin-bottom:8px;color:var(--mute)}
+
+/* hero: kartu putih dengan motif tetes air & gelombang */
+.hero{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,28px) clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+.hero::after{inset:auto 18px 50% auto;width:150px;height:150px;transform:translateY(50%);opacity:.12;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='20 0 70 78'%3E%3Cpath d='M62 2C58 9 47 20 47 29C47 37 54 41 62 41C70 41 77 37 77 29C77 20 66 9 62 2Z' fill='%23fcb82e'/%3E%3Cpath d='M23 74C24 60 34 51 52 50C66 49 78 46 83 37C88 46 87 58 80 66C74 72 66 74 56 74Z' fill='%2307b0c8'/%3E%3C/svg%3E") center/contain no-repeat}
+.hero h1{font-size:clamp(21px,2.6vw,27px);color:var(--deep);max-width:28ch}
+.hero p{color:var(--mute);font-size:14.5px;margin-top:6px;max-width:62ch}
+.hero .row{margin-top:16px}
+.hero .btn:not(.pri){background:#fff;color:var(--ink);border-color:var(--line)}
+.hero .btn.pri{background:var(--acc);color:#fff}
+.cdown{background:#fff6e0;color:#7a5600;border:1px solid #f6e3b4;font-size:12.5px;padding:3px 10px;border-radius:6px;margin-bottom:10px}
+
+/* kartu & bagian */
+.cards{gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tile{border-radius:var(--r);padding:14px 16px;gap:6px}
+a.tile:hover,button.tile:hover{transform:none;border-color:#9cc3e0;box-shadow:0 2px 8px rgb(16 40 64/.06)}
+.tile h3{font-size:15px}
+.tile p{font-size:13px}
+.tile .badge{width:34px;height:34px;border-radius:8px;font-size:12px;background:var(--acc)}
+.tile .meta{font-size:12px}
+.sec{margin-top:24px}
+.sec>h2{font-size:16.5px;margin-bottom:10px}
+.stat{gap:10px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.stat div{border-radius:var(--r);padding:11px 13px}
+.stat b{font-size:20px}
+.stat span{font-size:12px}
+.topic{padding:10px 12px;border-radius:var(--r);gap:12px}
+.topic .n{width:28px;height:28px;border-radius:7px;font-size:13px}
+.topic b{font-size:14.5px}
+.topic small{font-size:12.5px}
+.tabs{margin-bottom:14px;border-bottom-width:1px}
+.tabs button{padding:8px 12px;font-size:14px;border-bottom-width:2px;margin-bottom:-1px}
+.ex{border-radius:var(--r);padding:14px 16px;margin-bottom:10px}
+.dlg{background:rgb(16 40 64/.4)}
+
+/* materi */
+.prose h3{font-size:17px;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.prose h3::before{width:24px;height:24px;border-radius:6px;background:var(--acc);font-size:12.5px}
+.prose h4{font-size:15px}
+.prose ol>li{padding:8px 12px 8px 44px;border-radius:8px;background:#f3f8fc}
+.prose ol>li::before{width:22px;height:22px;font-size:12px;top:8px;left:12px;background:var(--acc)}
+.prose .box{border-radius:8px;padding:10px 14px;font-size:14px}
+.prose .box::before{font-size:11px}
+.prose table.t{border-radius:8px}
+.prose table.t th{background:#f0f5f9;color:var(--deep);font-size:12.5px;text-transform:uppercase;letter-spacing:.03em}
+.prose table.t tr:nth-child(even) td{background:#fafcfd}
+.prose table.kv td:first-child{background:#f7fafc}
+table.t,table.ntab{font-size:13.5px}
+.dlmenu{border-radius:8px;min-width:240px}
+.dlmenu button{font-size:13.5px;padding:8px 10px}
+
+/* soal */
+.qtext{font-size:15px}
+.opt{font-size:14.5px;border-width:1px;border-radius:8px;padding:8px 12px}
+.opt .l{width:24px;height:24px;font-size:12px;border-width:1px}
+.passage{font-size:14px;border-radius:8px}
+.expl{font-size:14px;border-radius:8px}
+
+/* timeline: lebih datar */
+.tl-hero{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tl-hero::after{content:"";position:absolute;right:24px;top:50%;width:120px;height:120px;transform:translateY(-50%);opacity:.14;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='20 0 70 78'%3E%3Cpath d='M62 2C58 9 47 20 47 29C47 37 54 41 62 41C70 41 77 37 77 29C77 20 66 9 62 2Z' fill='%23fcb82e'/%3E%3Cpath d='M23 74C24 60 34 51 52 50C66 49 78 46 83 37C88 46 87 58 80 66C74 72 66 74 56 74Z' fill='%2307b0c8'/%3E%3C/svg%3E") center/contain no-repeat}
+.tl-hero h1{font-size:clamp(21px,2.6vw,27px);color:var(--deep)}
+.tl-hero p{color:var(--mute);font-size:14px}
+.tl-kick{font-size:10.5px;padding:3px 8px;border-radius:5px}
+.tl-pill{background:var(--foam);border:0;color:var(--deep);font-size:12px;padding:3px 10px;border-radius:6px}
+.tl-now{border-radius:8px;padding:9px 14px}
+.tl-no{width:36px;height:36px;border-radius:8px;font-size:14px}
+.tl-fh h2{font-size:19px;color:var(--deep)}
+.tl-fh p{font-size:13px;color:var(--acc)}
+.tl-tab{border-radius:10px;box-shadow:var(--shadow)}
+.tl-head{background:#f0f5f9!important;color:var(--deep);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}
+.tl-row{padding:9px 14px;border-left-width:3px;font-size:13.5px}
+.tl-jam{font-size:13px}
+.jchip{font-size:10.5px;padding:1px 8px;border-radius:5px}
+.tl-note{font-size:13px;border-radius:8px}
+.ag{border-radius:var(--r);border-left-width:3px;padding:10px 12px}
+.ag span,.ag small{font-size:12px}
+.subs i{font-size:11.5px;border-radius:5px;padding:1px 8px}
+.sec-h{font-size:17px}
+.pdfdoc .phd img{width:auto;height:32px;padding-right:10px;border-right:1px solid #d6e6f3}
+.sbar>.brand{flex-direction:column;align-items:flex-start;gap:7px}
+.sbar>.brand .ras{height:38px}
+.sbar>.brand .lc{border-left:0;padding-left:2px;font-size:13.5px}
+.sbar>.brand .lc small{display:inline;margin-left:4px}
+.auth .hero::after{display:none}
+.hero h1,.hero p{position:relative;z-index:1}
+@media(max-width:700px){.hero::after{display:none}}
+.top .lc{white-space:nowrap}
+@media(max-width:480px){.top .who{display:none}}
+.tl-row.tl-head{font-size:11px;padding-top:7px;padding-bottom:7px}
