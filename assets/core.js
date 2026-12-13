@@ -144,7 +144,7 @@ async function route() {
   const fn = ROUTES[name] || ROUTES.beranda;
   S.route = name;
   document.body.classList.toggle('noside', !S.user || name === 'masuk');
-  document.querySelectorAll('#nav a[data-r]').forEach(a => a.classList.toggle('on', a.dataset.r === name || (name === 'hasil' && a.dataset.r === 'tryout')));
+  document.querySelectorAll('#nav a[data-r]').forEach(a => a.classList.toggle('on', (a.dataset.r === name && (!a.dataset.p || a.dataset.p === args[0])) || (name === 'hasil' && a.dataset.r === 'tryout')));
   document.querySelectorAll('#navSub a').forEach(a => a.classList.toggle('on', name === 'materi' && args[0] === a.dataset.s));
   drawer(false);
   try { await fn(...args); } catch (e) { console.error(e); page(`<div class="msg err">Terjadi kesalahan: ${esc(e.message)}</div>`); }

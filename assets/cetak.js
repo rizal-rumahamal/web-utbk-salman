@@ -3,7 +3,7 @@
 window.CETAK = (() => {
 const { esc, fmt, mathHTML, toast } = APP;
 const L = 'ABCDE';
-const BAG = { semua: 'Materi, Contoh & Latihan', materi: 'Ringkasan Materi', contoh: 'Contoh Soal & Pembahasan', latihan: 'Latihan Soal & Kunci' };
+const BAG = { semua: 'Materi, Contoh & Latihan', materi: 'Ringkasan Materi', contoh: 'Contoh Soal & Pembahasan', latihan: 'Latihan Soal & Kunci', modul: 'Materi & Contoh Soal' };
 
 function soal(q, no) {
   let h = `<div class="pq"><div class="pqt"><b>${no}.</b> ${q.d === 3 ? '<span class="ph">HOTS</span> ' : ''}${fmt(q.q)}</div>`;
@@ -23,8 +23,8 @@ const kunci = (q, no) => `<div class="pk"><b>${no}. Kunci: ${esc(QUIZ.keyText(q)
 
 function bagian(t, b) {
   const h = [];
-  if (b === 'semua' || b === 'materi') h.push(`<section class="ps"><h2>Ringkasan materi</h2><div class="prose">${mathHTML(t.html || '')}</div></section>`);
-  if ((b === 'semua' || b === 'contoh') && (t.contoh || []).length)
+  if (b === 'semua' || b === 'materi' || b === 'modul') h.push(`<section class="ps"><h2>Ringkasan materi</h2><div class="prose">${mathHTML(t.html || '')}</div></section>`);
+  if ((b === 'semua' || b === 'contoh' || b === 'modul') && (t.contoh || []).length)
     h.push(`<section class="ps"><h2>Contoh soal &amp; pembahasan</h2>${t.contoh.map((q, i) => soal(q, i + 1) + kunci(q, i + 1)).join('')}</section>`);
   if ((b === 'semua' || b === 'latihan') && (t.latihan || []).length)
     h.push(`<section class="ps"><h2>Latihan soal</h2><p class="pn">Kerjakan dahulu, lalu cocokkan dengan kunci di halaman berikutnya.</p>${t.latihan.map((q, i) => soal(q, i + 1)).join('')}</section>`,
@@ -97,7 +97,7 @@ function subtes(s, ts) {
     [''].concat(ts.flatMap(t => { const p = bagian(t, 'semua'); p[0] = `<h1 class="pth">${esc(t.judul)}</h1>` + p[0]; return p; })), `LCS ${s.id} - Modul ${s.nama}`.replace(/&/g, 'dan').replace(/[\\/:*?"<>|]/g, ' '));
 }
 /* tombol menu unduh untuk halaman topik */
-const menu = () => `<details class="dlpdf"><summary class="btn">⬇ Unduh PDF</summary><div class="dlmenu">${Object.entries(BAG).map(([k, v]) => `<button type="button" data-pdf="${k}">${k === 'semua' ? '<b>Lengkap</b> · ' : ''}${v}</button>`).join('')}</div></details>`;
+const menu = () => `<details class="dlpdf"><summary class="btn">⬇ Unduh PDF</summary><div class="dlmenu">${Object.entries(BAG).filter(([k]) => k !== 'modul').map(([k, v]) => `<button type="button" data-pdf="${k}">${k === 'semua' ? '<b>Lengkap</b> · ' : ''}${v}</button>`).join('')}</div></details>`;
 document.addEventListener('click', e => document.querySelectorAll('details.dlpdf[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; }));
 return { topik, subtes, menu };
 })();

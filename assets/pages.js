@@ -42,6 +42,7 @@ ROUTES.beranda = async () => {
   const nama = (S.profile?.full_name || 'Peserta').split(' ')[0];
   page(`<section class="hero">${countdown()}<h1>Halo, ${esc(nama)}! Siap taklukkan UTBK?</h1><p>Mulai dari materi per subtes, kuatkan dengan latihan HOTS, lalu ukur kemampuan lewat Try Out dan cocokkan skor dengan 3 prodi impian Anda.</p>
   <div class="row"><a class="btn pri" href="#materi">Belajar materi</a><a class="btn" href="#tryout">Kerjakan Try Out</a><a class="btn" href="#psikotes">Psikotes minat bakat</a></div></section>
+  ${(() => { const ag = BELAJAR_UI.agenda(3); return ag.length ? `<section class="sec"><h2>Agenda Learning Camp</h2><div class="agenda">${ag.map(e => `<a class="ag" href="${e.link || '#timeline'}" style="--c:${BELAJAR_UI.JENIS[e.jenis][1]}"><span>${esc(e.tgl)}${BELAJAR_UI.status(e) === 'kini' ? ' · <b>sedang berlangsung</b>' : ''}</span><b>${esc(e.nama)}</b><small>${esc(e.jam || '')}</small></a>`).join('')}</div><a class="small" href="#timeline">Lihat timeline lengkap →</a></section>` : ''; })()}
   <section class="sec"><h2>Progres Anda</h2><div class="stat">
     <div><b>${Object.keys(mp).length}</b><span>topik sudah dilatih</span></div>
     <div><b>${to.length}</b><span>Try Out dikerjakan</span></div>
